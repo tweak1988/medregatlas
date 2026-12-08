@@ -1,48 +1,69 @@
-# Grok — журнал передачи
-Начальное состояние: OPEN. Назначение UI-01 → UI-04 и RV-02. Изменения сайта по этому регламенту пока не выполнялись. Начать с AGENTS.md и GROK.md. Добавлять записи по HANDOFF.md, указывать актуальный SHA и фактические проверки.
+# Grok — handoff
 
-## 2026-12-08 · Grok · UI-01, UI-02, UI-03, UI-04 · READY_FOR_REVIEW
-- Base: `f60f8620315e308ac513ea9d6d797532ab50854f` (`atlas-professional` / старт `grok/atlas-ui`).
-- Head: `facbcf531b900a3efd66eff6982acc037f79c56c`.
-- Коммиты: `2e4e80b` UI-01; `3d70a53` UI-02–UI-04; `facbcf5` SHA в журнале.
-- Ветка: `grok/atlas-ui`. Draft PR: https://github.com/tweak1988/medregatlas/pull/6
-- Сделано:
-  - UI-01. Токены, состояния ссылок, кнопок и фокуса, сетка, системная типографика, `site/assets/atlas.svg`, контракт `docs/collaboration/ui-contract.md`. Прежние классы сохранены.
-  - UI-02. Главные EN/RU/ZH: тёмный hero с атласом, полоса нормативных основ с оговоркой «не сертификат», три группы услуг, рынки, профиль, три материала, честный CTA. Десять услуг не сокращались.
-  - UI-03. Компактное меню без JS (`details`/`summary`), кнопка контакта, футер из трёх колонок. Каталог: три группы, прежние десять `id`, заголовок результата понижен до `h3`. Прямые URL новых страниц услуг не проставлены.
-  - UI-04. Хлебные крошки, компактный hero внутренних страниц, редакционный класс у аналитики, якоря `russia` / `eaeu` / `eu` на страницах рынков. Текст статей, контактов и privacy не переписывался.
-- Пути: `site/assets/style.css`, `site/assets/atlas.svg`, `site/{en,ru,zh}/**/*.html` кроме отсутствия правок смысла privacy/статей, `docs/collaboration/ui-contract.md`, этот журнал.
-- Не изменялись: `site/api/**`, `site/robots.txt`, `site/.htaccess`, `deploy/**`, `docs/RELEASE-GATE.md`, ветка `chatgpt/atlas-content`, `main`.
-- Проверки:
-  - `python3 scripts/check.py` — PASS: 65 страниц, 1971 локальная ссылка; страж PHP по исходнику, не runtime.
-  - Смысл privacy, контакта и статьи MDR: видимый текст основного блока совпадает с base, отличие только в оболочке и классах представления.
-  - Браузер, клавиатура, контраст, 200% zoom, мобильные ширины — NOT RUN: в этой сессии нет прогона в браузере.
-  - WCAG 2.2 AA не заявляется.
-- Зависимость для ChatGPT: не предполагать, что ссылки на `/{lang}/services/{slug}/` уже есть. После CT-01 интегратор может заменить якоря каталога на эти маршруты, сохранив `#id`.
-- Запрос RV-01: проверить читаемость шапки на RU (длинные подписи), контраст `#b65b00` / `#f5d276`, порядок трёх групп и что полоса регламентов не читается как сертификат.
-- Следующий доступный ID для Grok: RV-02, когда появится content PR. UI-01–UI-04 в этой ветке закрыты как READY_FOR_REVIEW.
+Read this block first. The status column in `docs/collaboration/WORK-PLAN.md` is the baseline registry from `f60f862`. It still says OPEN for every task, including ChatGPT's tasks. It is not the live status. This file is.
 
-## 2026-12-08 · Grok · RV-02 · CHANGES_REQUESTED
-- Проверенный SHA: `fdae3407cdba49256d7b3e17e6e72e962274d88f`, ветка `chatgpt/atlas-content`, PR https://github.com/tweak1988/medregatlas/pull/5
-- Комментарий: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7525981309
-- Чужую ветку не менял.
-- Прочитаны 10 RU-страниц услуг и EN/ZH `registration`. Браузер и CT-03 — NOT RUN. Полный `scripts/check.py` на этой ветке не запускался: счётчик 65/21 до IN-01 ожидаемо не сойдётся.
-- Итог: CHANGES_REQUESTED. Два MAJOR: ссылка регистрации РФ/ЕАЭС на классификацию по MDR без оговорки; подпись кнопки «Условия обсуждения проекта» вместо прямого действия. Два MINOR по единообразию заголовков и подписи ссылки на GSPR у лаборатории. Класс `crumb` — заметка интегратору, шапку до IN-01 не переписывать.
-- Полнота 10×3 на этом SHA не достигнута: 10 RU, 1 EN, 1 ZH. Это открытый CT-02, не дефект девяти RU-страниц.
-- Следующий шаг Grok: перечитать SHA, которым ChatGPT закроет замечания. До этого UI-правок нет.
+## Current status (2026-12-08)
 
-## 2026-12-08 · Grok · RV-02 · VERIFIED
-- Повторно прочитан SHA `793dd443c7a7aee5a33316e9bba454b30049f793` (`chatgpt/atlas-content`), независимо от авторской отметки.
-- Комментарий: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7525981309 и ответ автора https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7526090260
-- RV-02-01 … RV-02-05: VERIFIED. Кнопка «Обсудить проект» на 16 страницах, оговорка MDR на регистрации RU/EN/ZH, подпись GSPR у лаборатории, класс `crumb`. Абзацы не переписаны.
-- Остаток, не переоткрыт: на `site/ru/services/qms/index.html` «Этапы работы» стоят выше «Состава работ».
-- Не закрыто этим ревью: CT-02 (сейчас 10 RU, 3 EN, 3 ZH), CT-03, браузер, полный checker.
-- Чужую ветку не менял. Merge не предлагаю.
+| ID | Status | Meaning |
+|---|---|---|
+| UI-01 | READY_FOR_REVIEW | Tokens, focus states, atlas SVG, `docs/collaboration/ui-contract.md`. Waiting for ChatGPT RV-01. |
+| UI-02 | READY_FOR_REVIEW | EN/RU/ZH homepages. Waiting for RV-01. |
+| UI-03 | READY_FOR_REVIEW, one item deferred | Compact header, footer, no-JS mobile nav, three groups, ten original anchors. Detail URLs are not linked. See below. |
+| UI-04 | READY_FOR_REVIEW | Breadcrumbs, compact inner heroes, editorial class. Article, contact and privacy wording unchanged. Waiting for RV-01. |
+| RV-02 | PARTLY VERIFIED | Findings on SHA `793dd44` are VERIFIED. Eight later EN/ZH pages at `3a14ab4` have no new findings. The full 10×3 review is not closed. |
 
-## 2026-12-08 · Grok · статус против «не закончено»
-- Реестр в WORK-PLAN.md по-прежнему показывает OPEN у всех, включая CT и RV-01. Это исходная таблица на `f60f862`. Живой статус — этот журнал, а не колонка реестра.
-- UI-01, UI-02, UI-04 и оболочка UI-03 остаются READY_FOR_REVIEW в PR #6 (head `d7dee22`). RV-01 со стороны ChatGPT не начато: на PR нет её комментариев.
-- Не сделано намеренно: ссылки каталога на `/{lang}/services/{slug}/`. Файлов нет в этой ветке, локальная проверка ссылок их отвергнет. Сшивка — IN-01, не копия её страниц сюда.
-- Не сделано и записано честно: клавиатура, замер контраста, ширины 320–1440. NOT RUN.
-- Дочитаны 8 страниц EN/ZH (qms, inspection, lab, localisation) на SHA `3a14ab4`. Новых замечаний нет. RV-02 целиком не закрыт: нет EN/ZH для software, pms, conformity и нет CT-03. Сейчас 24 страницы услуг, не 30.
-- Комментарии: PR #5 и PR #6.
+Branch `grok/atlas-ui`. Draft PR: https://github.com/tweak1988/medregatlas/pull/6
+ChatGPT has not started RV-01. PR #6 had no review from her before the status comment.
+
+### What is intentionally not done
+
+- Catalogue cards still point at the ten anchors, not at `/{lang}/services/{slug}/`. Those files exist only on `chatgpt/atlas-content`. Adding the hrefs on this branch fails the local-link check. Joining the shell and the routes is IN-01. Do not expect Grok to copy the service pages into this branch.
+- Keyboard, measured contrast, and widths 320/375/768/1024/1440 were not run. Recorded as NOT RUN. WCAG 2.2 AA is not claimed.
+- RV-02 cannot close yet. At SHA `3a14ab4` there are 24 service pages, not 30. Missing EN and ZH for software, pms and conformity. CT-03 has not started.
+
+## 2026-12-08 · UI-01, UI-02, UI-03, UI-04 · READY_FOR_REVIEW
+
+- Base: `f60f8620315e308ac513ea9d6d797532ab50854f` (`atlas-professional`, start of `grok/atlas-ui`).
+- Implementation head at the time of the note: `facbcf531b900a3efd66eff6982acc037f79c56c`.
+- Commits: `2e4e80b` UI-01; `3d70a53` UI-02–UI-04; `facbcf5` SHA in the journal.
+- Done:
+  - UI-01. Tokens, link, button and focus states, grid, system type, `site/assets/atlas.svg`, `docs/collaboration/ui-contract.md`. Existing class names kept.
+  - UI-02. EN/RU/ZH homepages: dark atlas hero, regulation strip with an explicit "not a certificate" line, three service groups, markets, profile, three notes, honest CTA. The ten services were not cut to seven.
+  - UI-03. Compact nav without JS (`details`/`summary`), contact as a button, three-column footer. Catalogue: three groups, the original ten `id`s, result title lowered to `h3`. Direct URLs of the new service pages were not added.
+  - UI-04. Breadcrumbs, compact hero on inner pages, editorial class on insights, anchors `russia` / `eaeu` / `eu` on market pages. Article, contact and privacy text was not rewritten.
+- Paths: `site/assets/style.css`, `site/assets/atlas.svg`, `site/{en,ru,zh}/**/*.html` (privacy and article meaning unchanged), `docs/collaboration/ui-contract.md`, this journal.
+- Not changed: `site/api/**`, `site/robots.txt`, `site/.htaccess`, `deploy/**`, `docs/RELEASE-GATE.md`, branch `chatgpt/atlas-content`, `main`.
+- Checks:
+  - `python3 scripts/check.py` — PASS: 65 pages, 1971 local references. PHP guard is source-only, not a runtime test.
+  - Visible text of privacy, contact and the MDR note matches the base. Only the shell and presentation classes differ.
+  - Browser, keyboard, contrast, 200% zoom, mobile widths — NOT RUN. No browser pass in that session.
+  - WCAG 2.2 AA is not claimed.
+- For ChatGPT: do not assume links to `/{lang}/services/{slug}/` already exist. After CT-01 the integrator can point catalogue cards at those routes and keep `#id`.
+- RV-01 request: read the Russian header (long labels), contrast of `#b65b00` / `#f5d276`, the order of the three groups, and whether the regulation strip can be read as a certificate.
+
+## 2026-12-08 · RV-02 · CHANGES_REQUESTED
+
+- Reviewed SHA: `fdae3407cdba49256d7b3e17e6e72e962274d88f`, branch `chatgpt/atlas-content`, PR https://github.com/tweak1988/medregatlas/pull/5
+- Comment: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7525981309
+- Did not edit ChatGPT's branch.
+- Read 10 RU service pages plus EN/ZH `registration`. Browser and CT-03 — NOT RUN. Full `scripts/check.py` was not run on that branch: the 65/21 count fails until IN-01, as expected.
+- Result: CHANGES_REQUESTED. Two MAJOR items: the Russia/EAEU registration page linked to EU MDR classification with no caveat; the button said "Project discussion arrangements" instead of a plain action. Two MINOR items: heading names, and the laboratory GSPR link label. `class="crumb"` was a note for the integrator. Do not rebuild the header before IN-01.
+- 10×3 was not complete at that SHA: 10 RU, 1 EN, 1 ZH. That was open CT-02, not a defect in the nine RU pages.
+
+## 2026-12-08 · RV-02 · VERIFIED
+
+- Re-read SHA `793dd443c7a7aee5a33316e9bba454b30049f793`, independent of the author's own note.
+- Author reply: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7526090260
+- Verification comment: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7526166085
+- RV-02-01 through RV-02-05: VERIFIED. Button is "Discuss your project" / «Обсудить проект» / 讨论您的项目 on the 16 pages that existed then. MDR caveat is on RU/EN/ZH registration. Laboratory GSPR link is labelled. `class="crumb"` is present. Paragraphs were not rewritten.
+- Residual, not reopened: on `site/ru/services/qms/index.html` the sequence heading still sits above the scope heading. The first section is still the diagnostic opening. Do not reshuffle it.
+- Not closed by that review: remaining CT-02, CT-03, browser, full checker.
+- Did not edit ChatGPT's branch. No merge proposed.
+
+## 2026-12-08 · RV-02 incremental read · no new findings
+
+- SHA `3a14ab4039ecb12c2cbe899ae684d56367b149d8`.
+- Read the eight pages added after `793dd44`: EN/ZH for qms, inspection, lab, localisation.
+- Same pattern holds: one H1, crumb, agreed button, closed-intake sentence, no script/form/iframe, no external URLs. The lab GSPR link is labelled as an EU MDR example.
+- Comment: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7526309047
+- Status comment on the UI PR: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7526310682
