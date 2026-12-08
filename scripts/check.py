@@ -1,0 +1,42 @@
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit,unquote
+ROOT=(Path(__file__).resolve().parents[1]/"site").resolve()
+class Parser(HTMLParser):
+ def __init__(self):
+  super().__init__();self.refs=[];self.ids=set();self.errors=[];self.h1=0;self.lang=None;self.noindex=False
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=="html":self.lang=a.get("lang")
+  if tag=="h1":self.h1+=1
+  if tag in {"script","iframe","form"}:self.errors.append("forbidden in static page: "+tag)
+  if tag=="meta" and a.get("name")=="robots" and "noindex" in a.get("content",""):self.noindex=True
+  if "id" in a:
+   if a["id"] in self.ids:self.errors.append("duplicate id "+a["id"])
+   self.ids.add(a["id"])
+  self.refs.extend(a[k] for k in ("href","src") if k in a)
+def parse(path):
+ p=Parser();p.feed(path.read_text(encoding="utf-8"));return p
+pages={p:parse(p) for p in ROOT.rglob("*.html")}
+errors=[];count=0
+for page,p in pages.items():
+ rel=page.relative_to(ROOT);expected={"en":"en","ru":"ru","zh":"zh-Hans"}.get(rel.parts[0])
+ if p.h1!=1 or not p.noindex or p.lang not in {"en","ru","zh-Hans"} or expected and p.lang!=expected:errors.append(str(rel)+": metadata")
+ errors.extend(str(rel)+": "+e for e in p.errors)
+ for ref in p.refs:
+  count+=1;u=urlsplit(ref)
+  if u.scheme or u.netloc:errors.append(str(rel)+": external "+ref);continue
+  path=unquote(u.path);d=(ROOT/path.lstrip("/") if path.startswith("/") else page.parent/path) if path else page
+  if d.is_dir():d=d/"index.html"
+  d=d.resolve()
+  if not d.is_relative_to(ROOT) or not d.is_file():errors.append(str(rel)+": missing "+ref);continue
+  if u.fragment and d in pages and u.fragment not in pages[d].ids:errors.append(str(rel)+": missing anchor "+ref)
+if len(pages)!=65:errors.append("expected 65 HTML pages")
+for lang in ("en","ru","zh"):
+ if len(list((ROOT/lang).rglob("index.html")))!=21:errors.append(lang+": expected 21 pages")
+if "Disallow: /" not in (ROOT/"robots.txt").read_text():errors.append("preview robots missing")
+php=(ROOT/"api/enquiry.php").read_text()
+if any(x in php.lower() for x in ("formspree","mailto:","curl_","mail(")):errors.append("unexpected external delivery code")
+if "release_approved" not in php or "enabled" not in php:errors.append("release gate missing")
+if errors:raise SystemExit("\n".join(errors))
+print(f"PASS: {len(pages)} static pages, {count} local references; PHP source guard checks (not runtime tests)")

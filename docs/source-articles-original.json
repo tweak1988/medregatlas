@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "mdr",
+    "en": {
+      "title": "EU MDR 2017/745",
+      "dek": "The file has to prove one intended purpose, not a neighbouring device.",
+      "body": [
+        "Regulation (EU) 2017/745 sets the rules for most medical devices placed on the Union market. A longer file is not the requirement. The requirement is to show that the device, as described, is safe and performs as claimed, and to show it with evidence rather than adjectives.",
+        "The usual failure is a split file. The label and instructions describe one use. The clinical evaluation investigates a broader or older one, often lifted from an equivalent device. The general safety and performance checklist then says “met” without pointing at the evidence that covers this purpose.",
+        "Start with the intended purpose and fix the wording. Classification, clinical strategy, the risk file, labelling, and post-market surveillance all have to use that same sentence. If three sections describe three slightly different devices, the file cannot be closed.",
+        "Post-market surveillance is not a folder you open after the certificate. Complaints, literature, and vigilance have to be able to change the risk file and the clinical evaluation. A plan that only collects data, and never says who reads it, will not survive a serious review."
+      ],
+      "checks": [
+        "Write the intended purpose in one paragraph and stop editing it.",
+        "Search the clinical evaluation and the risk file for any use that paragraph does not allow.",
+        "Every “met” on the GSPR checklist needs a document, not an impression."
+      ]
+    },
+    "ru": {
+      "title": "EU MDR 2017/745",
+      "dek": "Досье должно подтверждать одно назначение, а не соседнее изделие.",
+      "body": [
+        "Регламент (EU) 2017/745 задаёт правила для большинства медицинских изделий на рынке Союза. Более длинное досье само по себе не требуется. Требуется показать, что изделие в описанном виде безопасно и делает заявленное, и показать это доказательствами, а не прилагательными.",
+        "Обычный провал — досье, которое разошлось само с собой. Этикетка и инструкция описывают одно применение. Клиническая оценка смотрит шире или в прошлое, часто по эквивалентному изделию. В чек-листе общих требований безопасности и эффективности стоит «выполнено», но ссылки на доказательство именно этого назначения нет.",
+        "Начните с назначения и зафиксируйте формулировку. Класс, клиническая стратегия, файл рисков, маркировка и постмаркетинговое наблюдение должны опираться на ту же фразу. Если три раздела описывают три чуть разных изделия, сводить уже нечего.",
+        "Постмаркетинговый надзор — не папка, которую открывают после сертификата. Жалобы, литература и сообщения о неблагоприятных событиях должны уметь менять файл рисков и клиническую оценку. План, который только собирает данные и не называет, кто их читает, серьёзной проверки не выдержит."
+      ],
+      "checks": [
+        "Напишите назначение одним абзацем и перестаньте его править.",
+        "Поищите в клинической оценке и в файле рисков применение, которого в этом абзаце нет.",
+        "Каждое «выполнено» в чек-листе GSPR должно ссылаться на документ, а не на ощущение."
+      ]
+    },
+    "zh": {
+      "title": "EU MDR 2017/745",
+      "dek": "要证明的是这一个预期用途，而不是另一台相近器械。",
+      "body": [
+        "欧盟法规 (EU) 2017/745 规定了大多数投放到欧盟市场的医疗器械所要遵守的规则。法规并不要求把文件写得更长，而要求证明：按所述方式，器械是安全的，并且做到了所声称的性能。这一点要用证据说明，不能用形容词代替。",
+        "常见的失败是文档前后不一致。标签和使用说明写的是一种用途，临床评价写的却是更宽或更早的用途，而且往往是从等同性器械搬来的。一般安全和性能要求清单上写着“符合”，后面却没有指向能证明这一预期用途的证据。",
+        "先写预期用途，并把表述固定下来。分类、临床策略、风险文档、标签和上市后监督都必须沿用同一句话。如果三个章节写的是三台略有差别的器械，论证就无法收束，文档也不能定稿。",
+        "上市后监督不是拿到证书之后才打开的文件夹。投诉、文献和警戒信息必须能够反过来修改风险文档和临床评价。一份只收集数据、却不写明由谁阅读的计划，经不起认真审评。"
+      ],
+      "checks": [
+        "用一段话写明预期用途，然后停止修改。",
+        "在临床评价和风险文档中查找这段话不允许的用途。",
+        "一般安全和性能要求清单上的每一处“符合”都要指向文件，而不是印象。"
+      ]
+    }
+  },
+  {
+    "slug": "ivdr",
+    "en": {
+      "title": "IVDR 2017/746",
+      "dek": "An IVD is not an MDR device with a different cover page.",
+      "body": [
+        "Regulation (EU) 2017/746 covers in vitro diagnostic devices. The logic is close to the MDR and the documents are not interchangeable. An IVD proves analytical and clinical performance for a stated purpose: what is detected or measured, in which specimen, for which patient, and what decision the result is allowed to support.",
+        "Performance evaluation is the centre of the file. Scientific validity, analytical performance, and clinical performance answer different questions. A literature pack that never states the question, or a study population that does not match the intended patient, leaves the claim unsupported.",
+        "Classification under the IVDR is driven by the intended purpose and the risk to the patient and to public health, including companion diagnostics and self-testing. Copying a class from a similar kit without writing the rationale is how files get sent back.",
+        "Labelling has to say what the result is for and what it is not for. If the instructions imply a clinical decision the performance data never tested, the device on the market is not the device in the file."
+      ],
+      "checks": [
+        "State the analyte, specimen, user, and decision the result supports.",
+        "Keep scientific validity, analytical performance, and clinical performance in separate arguments.",
+        "Check that the instructions do not promise a use the performance data do not cover."
+      ]
+    },
+    "ru": {
+      "title": "IVDR 2017/746",
+      "dek": "Диагностический набор — не изделие с другой обложкой.",
+      "body": [
+        "Регламент (EU) 2017/746 относится к изделиям для диагностики in vitro. Логика близка к MDR, но документы не взаимозаменяемы. Изделие in vitro подтверждает аналитические и клинические характеристики для заявленного назначения: что определяется или измеряется, в каком образце, у какого пациента и какое решение этот результат вправе поддерживать.",
+        "Оценка эффективности — центр досье. Научная обоснованность, аналитические характеристики и клиническая эффективность отвечают на разные вопросы. Подборка литературы без сформулированного вопроса или исследование не на той популяции оставляют заявление без опоры.",
+        "Класс по IVDR следует из назначения и из риска для пациента и для общественного здоровья, в том числе для сопутствующей диагностики и самотестирования. Взять класс у похожего набора и не написать обоснование — верный способ получить досье обратно.",
+        "Маркировка должна говорить, для чего результат и для чего он не годится. Если инструкция намекает на клиническое решение, которого в данных об эффективности нет, на рынке оказывается не то изделие, что описано в досье."
+      ],
+      "checks": [
+        "Назовите аналит, образец, пользователя и решение, которое результат поддерживает.",
+        "Научную обоснованность, аналитические характеристики и клиническую эффективность держите отдельными аргументами.",
+        "Проверьте, что инструкция не обещает применение, которого в данных об эффективности нет."
+      ]
+    },
+    "zh": {
+      "title": "IVDR 2017/746",
+      "dek": "体外诊断器械不是换了封面的 MDR 器械。",
+      "body": [
+        "欧盟法规 (EU) 2017/746 适用于体外诊断器械。思路与 MDR 相近，但两套文件不能互换。体外诊断器械必须针对预期用途证明分析性能和临床性能，也就是：检测或测量什么、用何种样本、面向哪类患者，以及结果可以支持哪一项决定。",
+        "性能评价是文档的中心。科学有效性、分析性能和临床性能回答的是不同问题。没有写明问题的文献汇编，或研究人群与预期患者不符，都会使声称失去支撑。",
+        "IVDR 下的分类由预期用途以及对患者和公共卫生的风险决定，包括伴随诊断和自我检测。从相似试剂盒抄来分类、却不写出理由，是文档被退回的常见原因。",
+        "标签必须写明结果可以用于什么、不可以用于什么。如果使用说明暗示了性能数据并未验证的临床决定，市场上的器械就不再是文档所描述的那一台。"
+      ],
+      "checks": [
+        "写明分析物、样本、使用者和结果所支持的决定。",
+        "把科学有效性、分析性能和临床性能分成各自的论证。",
+        "核对使用说明没有承诺性能数据未覆盖的用途。"
+      ]
+    }
+  },
+  {
+    "slug": "iso-13485",
+    "en": {
+      "title": "ISO 13485",
+      "dek": "A quality system is the record of decisions, not a set of unused procedures.",
+      "body": [
+        "ISO 13485 is the quality management standard medical device manufacturers are expected to work to. It sits on the ideas of ISO 9001 and adds the controls a device file actually needs: design and development, purchasing, production, complaint handling, and the records that show each of those happened.",
+        "Auditors do not fail you for a missing logo on a procedure. They fail you for the gap between the procedure and the device. Design inputs that do not trace to the intended purpose, a supplier file that never defines what “critical” means, or a CAPA that closes with “training completed” and no check that the problem stopped — those are the findings.",
+        "Management review is where the system is examined. If the inputs are a stack of charts nobody questions, the review does not examine the system. Put complaints, audit results, supplier problems, and the regulatory changes that affect this device on the agenda.",
+        "The technical documentation and the QMS are one system. A design and development file that cannot be walked from input to output to verification will not be rescued by a well-formatted quality manual."
+      ],
+      "checks": [
+        "Trace one design input back to the intended purpose and forward to a test.",
+        "Name which suppliers are critical and what you actually check.",
+        "Read the last CAPA: did anyone confirm the problem had stopped, or was training merely recorded?"
+      ]
+    },
+    "ru": {
+      "title": "ISO 13485",
+      "dek": "Система качества — это запись решений, а не набор процедур, которыми не пользуются.",
+      "body": [
+        "ISO 13485 — стандарт системы менеджмента качества, по которому работают производители медицинских изделий. Он опирается на ISO 9001 и добавляет то, без чего досье не живёт: проектирование и разработку, закупки, производство, работу с жалобами и записи о том, что это действительно было.",
+        "Аудитора не смущает отсутствие логотипа на процедуре. Его смущает разрыв между процедурой и изделием. Входные данные проектирования, которые не прослеживаются к назначению. Файл поставщика, где не сказано, что значит «критичный». CAPA, закрытая фразой «обучение проведено», без проверки, что проблема прекратилась. Это и есть несоответствия.",
+        "Анализ со стороны руководства — место, где систему проверяют. Если на вход кладут графики, которые никто не оспаривает, система не проверяется. В повестку должны входить жалобы, результаты аудитов, проблемы поставщиков и регуляторные изменения по этому изделию.",
+        "Техническая документация и СМК — одна система. Файл проектирования и разработки, по которому нельзя пройти от входа к выходу и к верификации, не спасёт аккуратно свёрстанное руководство по качеству."
+      ],
+      "checks": [
+        "Проследите один вход проектирования назад к назначению и вперёд к тесту.",
+        "Назовите, какие поставщики критичны и что вы реально проверяете.",
+        "Прочитайте последнюю CAPA: подтвердили, что проблема прекратилась, или только зафиксировали обучение?"
+      ]
+    },
+    "zh": {
+      "title": "ISO 13485",
+      "dek": "质量体系是决定的记录，不是一套无人使用的程序。",
+      "body": [
+        "ISO 13485 是医疗器械制造商应遵循的质量管理标准。它建立在 ISO 9001 的思路上，并加上器械文档真正需要的控制：设计和开发、采购、生产、投诉处理，以及证明这些活动确实发生过的记录。",
+        "审核员不会因为程序上少了一个标志就开不符合项。他们看的是程序和器械之间对不上的地方，例如：设计输入追溯不到预期用途；供应商文档没有写明“关键”指什么；纠正和预防措施以“培训已完成”结案，却没有核实问题是否已经停止。",
+        "管理评审应当用来检查体系本身。如果送进去的只是一叠无人质疑的图表，体系并没有被检查到。因此，议程上应列入投诉、审核结果、供应商问题，以及影响本器械的法规变化。",
+        "技术文档和质量管理体系是同一个体系。设计开发文档如果不能从设计输入追溯到设计输出，再追溯到验证，那么质量手册排得再整齐也过不了关。"
+      ],
+      "checks": [
+        "把一项设计输入往回追溯到预期用途，再往前追溯到对应的试验。",
+        "写明哪些供应商是关键的，以及您实际检查什么。",
+        "读最近一次纠正和预防措施：有人确认问题已经停止，还是只记录了培训？"
+      ]
+    }
+  },
+  {
+    "slug": "iso-14971",
+    "en": {
+      "title": "ISO 14971",
+      "dek": "Risk management is a living argument, not a spreadsheet left behind at design freeze.",
+      "body": [
+        "ISO 14971 is how a manufacturer identifies hazards, estimates and evaluates risk, controls it, and decides whether the residual risk is acceptable. The standard does not reward a long hazard list. It rewards a chain you can follow: hazard, hazardous situation, harm, control, and the evidence that the control works.",
+        "Benefit-risk is not a paragraph of optimism at the end. If the clinical benefit is described in one document and the residual risks in another, and they never meet, the conclusion is decorative. The same intended purpose has to sit at the top of both.",
+        "Production and post-production information is part of the process, not an appendix. Complaints, nonconformities, and new literature are how you learn whether the risk file was wrong. A file that cannot be updated is already out of date.",
+        "Risk controls that exist only as warnings in the instructions are the weakest kind. ISO 14971 puts information for safety last, after design and protective measures. If the hazard can be designed out or guarded against, a sentence in the instructions for use is not a substitute for that earlier control."
+      ],
+      "checks": [
+        "Pick one hazard and walk it to a control and a verification record.",
+        "Check that residual risk and claimed benefit use the same intended purpose.",
+        "Show where a real complaint would change the risk file."
+      ]
+    },
+    "ru": {
+      "title": "ISO 14971",
+      "dek": "Управление рисками — живой аргумент, а не таблица, застывшая в момент заморозки конструкции.",
+      "body": [
+        "ISO 14971 описывает, как производитель выявляет опасности, оценивает риск, снижает его и решает, приемлем ли остаточный риск. Длинный перечень опасностей сам по себе ничего не даёт. Нужна цепочка, по которой можно пройти: опасность, опасная ситуация, вред, мера и доказательство, что мера работает.",
+        "Соотношение пользы и риска — не бодрый абзац в конце. Если польза описана в одном документе, а остаточные риски в другом, и они нигде не встречаются, вывод ничего не решает. В начале обоих документов должно стоять одно и то же назначение.",
+        "Сведения с производства и из обращения — часть процесса, а не приложение. Жалобы, несоответствия и новая литература показывают, где оценка риска была неверной. Файл, который нельзя обновить, уже устарел.",
+        "Мера, которая существует только как предупреждение в инструкции, — самая слабая. По ISO 14971 информация по безопасности идёт после конструктивных и защитных мер. Если опасность можно убрать конструкцией или закрыть защитой, фраза в инструкции по применению эту более раннюю меру не заменяет."
+      ],
+      "checks": [
+        "Возьмите одну опасность и дойдите до меры и записи верификации.",
+        "Проверьте, что остаточный риск и заявленная польза используют одно назначение.",
+        "Покажите, где реальная жалоба изменит файл рисков."
+      ]
+    },
+    "zh": {
+      "title": "ISO 14971",
+      "dek": "风险管理是持续的论证，不是设计冻结后留下的一张表。",
+      "body": [
+        "ISO 14971 说明制造商如何识别危险、估计和评价风险、加以控制，并判断剩余风险是否可接受。标准看重的不是危险清单有多长，而是一条可以顺着读下来的链条：危险、危险处境、伤害、控制措施，以及证明该措施有效的证据。",
+        "受益与风险不是文末一段乐观的话。如果临床受益写在一份文件里，剩余风险写在另一份里，两者从不相遇，结论就只是装饰。两份文件开头必须是同一个预期用途。",
+        "生产和生产后信息是过程的一部分，不是附录。投诉、不符合项和新文献用来判断风险文档是否有误。不能更新的文档已经过时。",
+        "只存在于使用说明警告中的风险控制是最弱的一种。ISO 14971 把安全信息放在设计和防护措施之后。如果危险可以通过设计消除或加以防护，使用说明里的一句话不能代替更靠前的控制措施。"
+      ],
+      "checks": [
+        "选一项危险，走到控制措施和验证记录。",
+        "核对剩余风险和所声称的受益使用同一个预期用途。",
+        "说明真实投诉会在哪里改变风险文档。"
+      ]
+    }
+  },
+  {
+    "slug": "intended-purpose",
+    "en": {
+      "title": "Intended purpose",
+      "dek": "One paragraph. The rest of the file has to stay within it.",
+      "body": [
+        "The intended purpose is the claim the whole file has to stand behind: who the patient is, what the device does, in which setting, who uses it, and what it does not do. Under the MDR it is not a marketing line. It is the scope of the evidence.",
+        "Drift usually starts in one of three places. The label is tightened by regulatory affairs, the clinical evaluation is widened by someone copying an equivalent device, or the risk file keeps a hazard from a feature that was deleted two versions ago. None of those people think they changed the device. Together they did.",
+        "Write the purpose once, in plain sentences, and quote that text in every other section. If you claim equivalence, argue it against that text, not against a related device that happens to share a material.",
+        "If you cannot state what the device is not for, the purpose is not yet defined. Exclusions are part of the purpose. They keep the clinical question and the warnings aligned with the evidence."
+      ],
+      "checks": [
+        "Freeze one paragraph and paste it, unchanged, into the CER and the risk file.",
+        "List the uses you are explicitly not claiming.",
+        "Delete leftover claims that belonged to the equivalent device."
+      ]
+    },
+    "ru": {
+      "title": "Назначение",
+      "dek": "Один абзац. Остальному досье нельзя от него отходить.",
+      "body": [
+        "Назначение — заявление, на котором стоит всё досье: кто пациент, что делает изделие, в каких условиях, кто им пользуется и чего оно не делает. По MDR это не строка для рекламы. Это рамка, внутри которой должны лежать доказательства.",
+        "Расхождение обычно начинается в одном из трёх мест. Маркировку сужает регуляторный раздел. Клиническую оценку расширяет тот, кто копирует эквивалентное изделие. Файл рисков хранит опасность от функции, которую убрали две версии назад. Каждый уверен, что изделие не менял. Вместе они его изменили.",
+        "Напишите назначение один раз, простыми фразами, и пусть остальные разделы его цитируют. Эквивалентность, если вы на неё опираетесь, доказывают относительно этого текста, а не относительно соседнего изделия с тем же материалом.",
+        "Если вы не можете сказать, для чего изделие не предназначено, вы ещё не знаете, для чего оно. Исключения — часть назначения. Без них клинический вопрос и предупреждения расходятся с фактом."
+      ],
+      "checks": [
+        "Зафиксируйте один абзац и вставьте его без изменений в CER и файл рисков.",
+        "Перечислите применения, которые вы явно не заявляете.",
+        "Удалите оставшиеся заявления, которые принадлежали эквивалентному устройству."
+      ]
+    },
+    "zh": {
+      "title": "预期用途",
+      "dek": "一段话。其余章节不得超出这段话。",
+      "body": [
+        "预期用途是整份文档必须支撑的声称：患者是谁、器械做什么、在何种环境下、由谁使用，以及它不做什么。在 MDR 下，它不是一句营销用语，而是证据的范围。",
+        "偏离通常从三处开始。法规事务把标签写窄了；有人照抄等同性器械，把临床评价写宽了；风险文档还留着两版之前已经删掉的功能所对应的危险。这三处的负责人往往都认为自己没有改器械。合在一起，器械其实已经被改了。",
+        "预期用途只写一次，用明白的句子，并让其余每个章节引用这段文字。如果主张等同性，就要对照这段文字来论证，而不是对照一台碰巧共用某种材料的相关器械。",
+        "如果不能说明器械不用于什么，预期用途就还没有定义。排除项是用途的一部分。它们使临床问题和警告与证据保持一致。"
+      ],
+      "checks": [
+        "固定一段话，原样贴入临床评价报告和风险文档。",
+        "列出您明确不声称的用途。",
+        "删去属于等同性器械的残留声称。"
+      ]
+    }
+  },
+  {
+    "slug": "gspr",
+    "en": {
+      "title": "GSPR checklist",
+      "dek": "“Met” is not an answer. It is a pointer that has to land on a document.",
+      "body": [
+        "Annex I of the MDR lists the general safety and performance requirements. The checklist is how a manufacturer says, for each one, that it is met or that it does not apply — and, if it does not apply, why. Reviewers treat a bare “met” as unfinished work.",
+        "A usable row names the requirement, says whether it applies to this device, points to the document that shows it, and notes anything still open. If the pointer is “see technical file”, the row is empty. The technical file is the whole binder.",
+        "Some requirements concern design, some the information supplied with the device, and some clinical evidence. Mixing them in one sentence makes the pointer useless. Split the answer so a reviewer can open one document and see the claim covered.",
+        "When a requirement does not apply, write why in one sentence that uses the intended purpose. “Not a sterile device” is a reason. “N/A” is not."
+      ],
+      "checks": [
+        "Open three “met” rows and follow the pointer to a real page.",
+        "Rewrite every bare N/A with a one-sentence reason.",
+        "Check that the reason uses the same intended purpose as the label."
+      ]
+    },
+    "ru": {
+      "title": "Чек-лист GSPR",
+      "dek": "«Выполнено» — не ответ. Это указатель, который должен попасть в документ.",
+      "body": [
+        "Приложение I к MDR перечисляет общие требования безопасности и эффективности. Чек-лист — это способ сказать по каждому пункту: выполнено, не применяется или не применяется по такой-то причине. Голое «выполнено» рецензент читает как незаконченную работу.",
+        "Нормальная строка называет требование, говорит, относится ли оно к этому изделию, указывает документ, где это видно, и отмечает, что осталось. Ссылка «см. техническое досье» пустая: техническое досье — это вся папка.",
+        "Одни требования про конструкцию, другие про информацию для пользователя, третьи про клинические данные. Если смешать их в одном предложении, ссылка бесполезна. Разделите ответ так, чтобы рецензент открыл один документ и увидел, чем заявление закрыто.",
+        "Если требование не применяется, напишите почему одним предложением и со ссылкой на назначение. «Изделие не стерильное» — причина. «Неприменимо» без пояснения — нет."
+      ],
+      "checks": [
+        "Откройте три строки «выполнено» и дойдите по указателю до реальной страницы.",
+        "Перепишите каждое голое «неприменимо»: причина в одно предложение.",
+        "Проверьте, что причина опирается на то же назначение, что и этикетка."
+      ]
+    },
+    "zh": {
+      "title": "一般安全和性能要求清单",
+      "dek": "“符合”不是答案。它必须指向一份文件。",
+      "body": [
+        "MDR 附件 I 列出一般安全和性能要求。清单用来逐条说明：已符合，或不适用；如果不适用，要说明原因。审评人员把光秃秃的“符合”视为未完成的工作。",
+        "可用的一行要写出这项要求、是否适用于本器械、哪份文件加以证明，以及还有什么没有关闭。如果只写“见技术文档”，这一行就是空的，因为技术文档指的就是整本文件，这样写等于没有指向具体出处。",
+        "有的要求关系设计，有的关系随器械提供的信息，有的关系临床证据。如果把它们写进同一句话，指向就失去了用处。应当拆开写，让审评人员打开一份文件，就能看到这项声称靠什么证据成立。",
+        "某项要求不适用时，用一句话写明原因，并写上预期用途。“不是无菌器械”是原因。只写“不适用”则不是。"
+      ],
+      "checks": [
+        "打开三行“符合”，顺着引用找到真实的页。",
+        "把每一处没有说明的“不适用”改写成一句话的原因。",
+        "核对原因与标签使用同一个预期用途。"
+      ]
+    }
+  },
+  {
+    "slug": "clinical-evaluation",
+    "en": {
+      "title": "Clinical evaluation",
+      "dek": "The question has to match the device you are actually selling.",
+      "body": [
+        "A clinical evaluation asks whether the device, used as described, produces the benefit claimed at an acceptable risk. It is not a literature review with the product name on the cover. The question, the data, and the conclusion have to be about this purpose.",
+        "Equivalence is accepted only within narrow limits. The devices have to be close in clinical, technical, and biological characteristics, and you have to have access to the data the claim rests on. A paragraph that says “similar materials” is not an equivalence argument.",
+        "If you have your own clinical data, say what was measured, in whom, against what, and what was not shown. Gaps are allowed. Hidden gaps are not. The post-market plan is where the remaining questions are supposed to be answered.",
+        "The conclusion should stay plain. Restate the purpose, the benefit that was shown, the residual risks that remain, and the data that would change the answer. Emphatic wording usually hides a gap."
+      ],
+      "checks": [
+        "Write the clinical question in one sentence that includes the intended purpose.",
+        "If you claim equivalence, name the three characteristics and the data you actually have.",
+        "List the gaps and tie each one to a post-market action."
+      ]
+    },
+    "ru": {
+      "title": "Клиническая оценка",
+      "dek": "Вопрос должен быть про то изделие, которое вы продаёте.",
+      "body": [
+        "Клиническая оценка отвечает на вопрос: даёт ли изделие при заявленном применении заявленную пользу при приемлемом риске. Это не обзор литературы с названием продукта на обложке. Вопрос, данные и вывод должны относиться к этому назначению.",
+        "Эквивалентность доказывают узко. Изделия должны быть близки по клиническим, техническим и биологическим характеристикам, и у вас должен быть доступ к данным, на которых стоит заявление. Фраза «материалы похожи» аргументом не является.",
+        "Если есть собственные клинические данные, напишите, что измеряли, у кого, с чем сравнивали и чего не показали. Пробел допустим. Скрытый пробел — нет. Оставшиеся вопросы должны быть закрыты в постмаркетинговом плане.",
+        "Вывод должен быть сухим и точным. Повторите назначение, показанную пользу, оставшиеся остаточные риски и данные, которые изменят ответ. Резкая формулировка обычно закрывает пробел."
+      ],
+      "checks": [
+        "Напишите клинический вопрос одним предложением, которое включает назначение.",
+        "Если заявляете эквивалентность, назовите три характеристики и данные, которые у вас действительно есть.",
+        "Перечислите пробелы и привяжите каждый к действию после выхода на рынок."
+      ]
+    },
+    "zh": {
+      "title": "临床评价",
+      "dek": "问题必须针对您实际销售的那台器械。",
+      "body": [
+        "临床评价要问的是：按所述方式使用时，器械是否在可接受的风险下产生所声称的受益。它不是封面上印着产品名称的文献综述。问题、数据和结论都必须关于这一预期用途。",
+        "等同性只在很窄的限度内被接受。器械必须在临床、技术和生物学特性上接近，而且您必须能够获得该声称所依据的数据。一段“材料相似”不是等同性论证。",
+        "如果有自己的临床数据，要写明测量了什么、在谁身上、与什么比较、没有显示什么。空白可以存在，隐藏的空白不行。其余问题应在上市后计划中回答。",
+        "结论应当平实：重述预期用途、已经证明的受益、仍然存在的剩余风险，以及哪些数据会改变这个结论。措辞越用力，往往越是在掩盖缺口。"
+      ],
+      "checks": [
+        "用包含预期用途的一句话写下临床问题。",
+        "如果主张等同性，写明三项特性以及您实际掌握的数据。",
+        "列出缺口，并把每一项对应到一项上市后措施。"
+      ]
+    }
+  },
+  {
+    "slug": "post-market",
+    "en": {
+      "title": "Post-market surveillance",
+      "dek": "Collecting data is not surveillance. Someone has to be allowed to change the file.",
+      "body": [
+        "Post-market surveillance is how a manufacturer learns whether the file was right after the device is in use. It covers complaints, vigilance, literature, and, where needed, a post-market clinical follow-up. A plan that only says “we will monitor” is not a plan.",
+        "The useful plan names the sources, how often they are read, who reads them, and what happens if a signal appears. A signal that never reaches the risk file or the clinical evaluation has not been acted on.",
+        "PMCF is not automatic. If the clinical evaluation left a question open, the follow-up should be aimed at that question. A survey that asks users whether they like the device does not answer a gap in performance data.",
+        "Write the loop on one page: input, review, decision, update. If that page cannot be filled with named people and named documents, surveillance is not yet in place."
+      ],
+      "checks": [
+        "Name who reads complaints and how a serious complaint reaches the risk file.",
+        "Tie each open clinical question to a specific PMCF action, or close it.",
+        "Show the last time the clinical evaluation was actually updated from post-market data."
+      ]
+    },
+    "ru": {
+      "title": "Постмаркетинговый надзор",
+      "dek": "Собрать данные — ещё не надзор. Кто-то должен иметь право менять досье.",
+      "body": [
+        "Постмаркетинговый надзор — способ проверить, совпало ли досье с тем, как изделие ведёт себя у пользователя. Сюда входят жалобы, сообщения о неблагоприятных событиях, литература и, где нужно, постмаркетинговое клиническое наблюдение (PMCF). План из одной фразы «будем наблюдать» планом не является.",
+        "Рабочий план называет источники, как часто их смотрят, кто смотрит и что делают, если появляется сигнал. Сигнал, который не доходит до файла рисков или клинической оценки, для досье не существует.",
+        "PMCF не включается само. Если клиническая оценка оставила вопрос открытым, наблюдение должно отвечать именно на него. Опрос «нравится ли изделие» пробел в данных об эффективности не закрывает.",
+        "Опишите контур на одной странице: вход, разбор, решение, правка документа. Если на странице нельзя поставить реальные фамилии и реальные документы, надзор пока только обещание."
+      ],
+      "checks": [
+        "Назовите, кто читает жалобы и как серьёзная жалоба попадает в файл рисков.",
+        "Каждый открытый клинический вопрос привяжите к конкретному действию PMCF или закройте его.",
+        "Покажите, когда клиническую оценку в последний раз действительно правили по данным из обращения."
+      ]
+    },
+    "zh": {
+      "title": "上市后监督",
+      "dek": "收集数据还不是监督。必须有人有权修改文档。",
+      "body": [
+        "上市后监督是制造商在器械投入使用后，用来判断文档是否正确的方法。它包括投诉、警戒、文献，以及必要时的上市后临床随访。只写“我们将监测”的计划不是计划。",
+        "有用的计划写明来源、阅读频率、由谁阅读，以及出现信号时怎么做。从未进入风险文档或临床评价的信号，等于没有被处理。",
+        "上市后临床随访不会自动发生。如果临床评价留下了未决问题，随访就应针对那个问题。询问用户是否喜欢器械的调查，填补不了性能数据的缺口。",
+        "用一页写清闭环：输入、评审、决定、更新。如果这一页填不上具体的人和具体的文件，监督就尚未建立。"
+      ],
+      "checks": [
+        "写明谁阅读投诉，以及严重投诉如何进入风险文档。",
+        "把每个未决临床问题对应到具体的上市后临床随访措施，或者将其关闭。",
+        "说明临床评价上一次真正根据上市后数据更新是在什么时候。"
+      ]
+    }
+  },
+  {
+    "slug": "classification",
+    "en": {
+      "title": "Classification",
+      "dek": "The class follows the purpose. It is not a number you pick and then justify.",
+      "body": [
+        "Annex VIII of the MDR sets the classification rules. The class is a consequence of the intended purpose, the duration of use, the degree of invasiveness, and whether the device is active. Writing the class first and the purpose second is how files contradict themselves.",
+        "Borderline cases need a written rationale, not a feeling. If two rules could apply, say which one you used and why the other does not. A notified body will ask. Having the sentence ready is cheaper than rewriting the file.",
+        "Software classification follows the same logic: what decision does the output support, and what is the state of the patient if that decision is wrong. A wellness claim that the instructions quietly turn into a diagnostic is a classification problem, not a wording problem.",
+        "Once the class is set, the conformity route follows. Do not describe a self-declaration route for a device the rules place in a higher class. The route and the class have to agree."
+      ],
+      "checks": [
+        "Write the class after the purpose, and cite the rule you used.",
+        "If two rules looked possible, say why one was rejected.",
+        "Check that the conformity route matches the class you just wrote."
+      ]
+    },
+    "ru": {
+      "title": "Классификация",
+      "dek": "Класс следует из назначения. Это не номер, который сначала выбирают, а потом оправдывают.",
+      "body": [
+        "Приложение VIII к MDR задаёт правила классификации. Класс — следствие назначения, длительности применения, степени инвазивности и того, является ли изделие активным. Если сначала пишут класс, а назначение подгоняют потом, досье начинает противоречить само себе.",
+        "Пограничный случай нуждается в письменном обосновании, а не в ощущении. Если подходят два правила, напишите, какое взяли и почему второе не подходит. Нотифицированный орган это спросит. Готовая фраза дешевле, чем переписывать досье.",
+        "Программное обеспечение классифицируют так же: какое решение поддерживает результат и что будет с пациентом, если решение неверное. Заявление «для здорового образа жизни», которое инструкция незаметно превращает в диагностику, — ошибка класса, а не стиля.",
+        "Когда класс выбран, из него следует маршрут оценки соответствия. Не описывайте самодекларирование для изделия, которое правила относят к более высокому классу. Маршрут и класс должны совпадать."
+      ],
+      "checks": [
+        "Напишите класс после назначения и укажите правило, которое использовали.",
+        "Если два правила выглядели возможными, скажите, почему одно отвергли.",
+        "Проверьте, что маршрут соответствия совпадает с классом, который вы только что написали."
+      ]
+    },
+    "zh": {
+      "title": "分类",
+      "dek": "类别由预期用途决定，不是先选定再回头解释的等级。",
+      "body": [
+        "MDR 附件 VIII 规定分类规则。类别是预期用途、使用持续时间、侵入程度以及器械是否为有源器械的结果。先写类别、再写用途，是文档自相矛盾的做法。",
+        "边界情形需要书面理由，而不是感觉。如果两条规则都可能适用，要写明采用了哪一条，以及为什么另一条不适用。公告机构会问。事先写好这句话，比事后重写文档代价更小。",
+        "软件分类遵循同一逻辑：输出支持什么决定，如果该决定错误，患者处于什么状态。使用说明把“健康生活”的声称悄悄变成诊断，这是分类问题，不是措辞问题。",
+        "类别一旦确定，符合性路径也就确定了。规则已经把器械放进更高类别时，不要再写成自我声明路径。路径必须和类别一致。"
+      ],
+      "checks": [
+        "在预期用途之后写类别，并引用所使用的规则。",
+        "如果两条规则看起来都可能适用，说明为什么否定了其中一条。",
+        "核对符合性路径与刚写下的类别一致。"
+      ]
+    }
+  },
+  {
+    "slug": "sgr",
+    "en": {
+      "title": "State registration (SGR)",
+      "dek": "An SGR is not a certificate, and it is not a general permit. The list is closed.",
+      "body": [
+        "A certificate of state registration is issued against a closed list. It is not a certificate from a certification body, and it does not stand in for a declaration where the regulation asks for one.",
+        "For cosmetics under TR CU 009/2011 the usual document is a declaration of conformity. State registration is for the products in Annex 12: children’s cosmetics, artificial tanning, skin lightening, tattoo cosmetics, intimate cosmetics, chemical hair colouring and perming, depilation, and some oral-hygiene products. The regulation does not require a certificate.",
+        "Disinfectants are not cosmetics. They are registered under Decision No. 299 of the Customs Union Commission, through Rospotrebnadzor. The same section of the list covers household chemicals, materials for drinking water, articles in contact with food, and adult hygiene items. Other regulations require state registration for food supplements, specialised food, new food additives, and some children’s goods. Ordinary adult cosmetics, ordinary packaged water, toys, and medicines are not on these lists.",
+        "A voluntary certificate, if the market asks for one, sits on top and replaces none of the mandatory documents. The applicant signs the declaration. The authority issues the state registration. This practice issues neither."
+      ],
+      "checks": [
+        "Match the claim to the list: Annex 12 of TR CU 009, Section II of Decision No. 299, or the specific regulation.",
+        "Do not call an SGR a certificate, and do not put a voluntary certificate in place of the mandatory form.",
+        "For a disinfectant, check that disinfection is actually claimed. Without that claim the route may be different."
+      ]
+    },
+    "ru": {
+      "title": "Свидетельство о государственной регистрации",
+      "dek": "СГР — не сертификат и не общий допуск. Перечень закрытый.",
+      "body": [
+        "Свидетельство о государственной регистрации выдают по закрытому перечню. Это не сертификат органа по сертификации и не замена декларации там, где регламент требует именно её.",
+        "Для косметики по ТР ТС 009/2011 обычный документ — декларация соответствия. СГР нужно продукции из приложения 12: детской, для загара, отбеливания кожи, татуажа, интимной, для химического окрашивания и завивки волос, для депиляции и части средств гигиены полости рта. Обязательного сертификата регламент не предусматривает.",
+        "Дезсредства — не косметика. Их регистрируют по Решению Комиссии Таможенного союза № 299, через Роспотребнадзор. Тот же раздел перечня закрывает бытовую химию, материалы для питьевой воды, изделия в контакте с пищей и гигиену для взрослых. По другим регламентам СГР требуют БАД, специализированное питание, новые пищевые добавки и часть детских изделий. Обычная взрослая косметика, обычная упакованная вода, игрушки и лекарства в эти перечни не входят.",
+        "Добровольный сертификат, если его просит рынок, идёт поверх и ни один обязательный документ не заменяет. Декларацию подписывает заявитель. СГР выдаёт уполномоченный орган. Эта практика не выдаёт ни того, ни другого."
+      ],
+      "checks": [
+        "Сверьте заявление с перечнем: приложение 12 ТР ТС 009, раздел II Решения № 299 или конкретный регламент.",
+        "Не называйте СГР сертификатом и не ставьте добровольный сертификат вместо обязательной формы.",
+        "Для дезсредства проверьте, что обеззараживание действительно заявлено. Без этого заявления маршрут может быть другим."
+      ]
+    },
+    "zh": {
+      "title": "国家注册证书",
+      "dek": "国家注册不是认证证书，也不是通用许可。清单是封闭的。",
+      "body": [
+        "国家注册证书只对封闭清单内的产品颁发。它不是认证机构出具的证书，也不能在法规要求符合性声明时代替声明。",
+        "按 TR CU 009/2011，化妆品通常办理符合性声明。国家注册适用于附件 12 中的产品：儿童化妆品、人工美黑、皮肤美白、纹饰化妆品、私密护理、化学染发与烫发、脱毛，以及部分口腔卫生用品。该法规不要求证书。",
+        "消毒剂不是化妆品。它们按海关同盟委员会第299号决议、经俄罗斯消费者权益保护局注册。同一部分清单还覆盖家用化学品、饮用水材料、接触食品的制品和成人卫生用品。其他法规对膳食补充剂、特殊膳食用食品、新的食品添加剂和部分儿童用品要求国家注册。普通成人化妆品、普通包装饮用水、玩具和药品不在这些清单中。",
+        "如果市场要求自愿证书，它只能叠加在上面，不能代替任何强制文件。声明由申请人签署。国家注册由主管机关颁发。本执业两者都不颁发。"
+      ],
+      "checks": [
+        "把声称对到清单：TR CU 009 附件 12、第299号决议第二节，或具体法规。",
+        "不要把国家注册叫成认证证书，也不要用自愿证书代替强制形式。",
+        "对消毒剂，核对是否确实声称消毒。没有这一声称，路径可能不同。"
+      ]
+    }
+  }
+]
