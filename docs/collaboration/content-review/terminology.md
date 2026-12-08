@@ -59,3 +59,22 @@
 | Контрактное производство | Contract manufacturing | 受托生产 |
 | Орган по сертификации | Certification body | 认证机构 |
 | Валидация процесса | Process validation | 过程确认 |
+
+## Лаборатории и локализация (CT-02)
+| RU | EN | ZH |
+|---|---|---|
+| Область аккредитации | Accreditation scope | 认可范围 |
+| Орган по аккредитации | Accreditation body | 认可机构 |
+| Расширение области | Scope extension | 扩项 |
+| Беспристрастность | Impartiality | 公正性 |
+| Метрологическая прослеживаемость | Metrological traceability | 计量溯源性 |
+| Неопределённость измерений | Measurement uncertainty | 测量不确定度 |
+| Проверка квалификации | Proficiency testing | 能力验证 |
+| Межлабораторные сличения | Interlaboratory comparisons | 实验室间比对 |
+| Верификация / валидация метода | Method verification / validation | 方法验证 / 确认 |
+| Несоответствующая работа | Nonconforming work | 不符合工作 |
+| Локализация производства | Manufacturing localisation | 生产本地化 |
+| Подтверждение производства в России | Confirmation of production in Russia | 证明产品在俄罗斯生产 |
+| Товарная позиция | Product entry | 产品条目 |
+
+Различать аккредитацию лаборатории, сертификацию СМК и государственную регистрацию МИ; подтверждение российского производства не является регистрацией МИ.
