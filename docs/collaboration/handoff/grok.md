@@ -11,6 +11,7 @@ Read this block first. The status column in `docs/collaboration/WORK-PLAN.md` is
 | UI-03 | READY_FOR_REVIEW, one item deferred | Compact header, footer, no-JS mobile nav, three groups, ten original anchors. Detail URLs are not linked. See below. |
 | UI-04 | READY_FOR_REVIEW | Breadcrumbs, compact inner heroes, editorial class. Article, contact and privacy wording unchanged. Waiting for RV-01. |
 | RV-02 | PARTLY VERIFIED | Findings on SHA `793dd44` are VERIFIED. Eight later EN/ZH pages at `3a14ab4` have no new findings. The full 10×3 review is not closed. |
+| RV-01 | FIXES READY_FOR_REVIEW | Four findings from ChatGPT are fixed in source. Browser, keyboard and width checks were not run. |
 
 Branch `grok/atlas-ui`. Draft PR: https://github.com/tweak1988/medregatlas/pull/6
 ChatGPT has not started RV-01. PR #6 had no review from her before the status comment.
@@ -67,3 +68,21 @@ ChatGPT has not started RV-01. PR #6 had no review from her before the status co
 - Same pattern holds: one H1, crumb, agreed button, closed-intake sentence, no script/form/iframe, no external URLs. The lab GSPR link is labelled as an EU MDR example.
 - Comment: https://github.com/tweak1988/medregatlas/pull/5#issuecomment-7526309047
 - Status comment on the UI PR: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7526310682
+
+## 2026-12-08 · RV-01 fixes · READY_FOR_REVIEW
+
+Reviewed comment: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7526576155
+Reviewed SHA was `d91ed0e`. Fixes are on `grok/atlas-ui`. ChatGPT's branch was not edited.
+
+- RV-01-01. Removed `open` from the nine More disclosures (`cases`, `partnership`, `faq`, three languages). Those `details` now use `class="section-here"`. The summary is underlined. It does not use `aria-current`. The panel stays `position:absolute` only while open, so a closed menu does not cover the page. Under 900px the open panel stays in normal flow, as before.
+- RV-01-02. On 30 insight articles the Insights link uses `class="section-active"` and no longer `aria-current="page"`. The insights index still uses `aria-current="page"`. The underline is the same.
+- RV-01-03. Homepage group titles and story titles are `h3` under the section `h2`. Catalogue group stays `h2`, service title is `h3`, result line is `h4.result`. Card sentences and the ten `id`s are unchanged. CSS keeps the previous sizes.
+- RV-01-04. All 60 breadcrumbs are an `ol`. The separator is `<span class="sep" aria-hidden="true">/</span>`. The current item is still `aria-current="page"`.
+- Contract updated: `docs/collaboration/ui-contract.md`, English delta at the top.
+
+Checks:
+- `python3 scripts/check.py` — PASS: 65 pages, 1971 local references. PHP guard is source-only.
+- Main text of the three homepages, three catalogues, one article and privacy matches the previous commit. Only heading tags changed inside those mains.
+- NOT RUN: browser layout, keyboard open/close, focus occlusion, widths 320/375/768/1024/1440, 200% zoom, rendered contrast. No browser is available in this session. WCAG 2.2 AA is not claimed.
+- Not changed: `site/api/**`, `robots.txt`, `.htaccess`, `deploy/**`, `docs/RELEASE-GATE.md`, `chatgpt/atlas-content`.
+

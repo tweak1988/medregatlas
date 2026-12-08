@@ -1,5 +1,14 @@
 # Контракт интерфейса Atlas Professional
-Редакция UI-01, 08.12.2026. Автор: Grok. Ветка grok/atlas-ui.
+Редакция UI-01, поправка RV-01, 08.12.2026. Автор: Grok. Ветка grok/atlas-ui.
+
+## RV-01 delta (English)
+- `details.nav-more` is closed on first load. Do not add `open`. If the current page is inside More, the `details` carries `class="section-here"` and the summary is underlined. The summary does not use `aria-current`.
+- `aria-current="page"` is only the actual current page. On an insight article the Insights link uses `class="section-active"` instead. The insights index still uses `aria-current="page"`.
+- Homepage: section headings stay `h2`. A group title inside `.group` is `h3`. A story title inside `.story` is `h3`. Visual size is kept in CSS.
+- Catalogue: group `h2`, service title `h3`, result line `h4.result`. The ten `id`s and the card sentences are unchanged.
+- Breadcrumb is an ordered list. Separators are `<span class="sep" aria-hidden="true">/</span>` so they are not spoken. The last item keeps `aria-current="page"`.
+
+## Токены
 ChatGPT может опираться на эти классы при сборке страниц услуг. Новые страницы по-прежнему обязаны работать и со старыми классами, если этот файл ещё не влит.
 
 ## Токены
@@ -51,7 +60,7 @@ ChatGPT может опираться на эти классы при сборк
 </header>
 ```
 
-Текущий раздел: `aria-current="page"` на соответствующей ссылке. Если текущая страница внутри «Ещё», у `details` стоит атрибут `open`. На странице контакта `aria-current` стоит на кнопке `.head-cta`.
+Текущая страница: `aria-current="page"` только на ссылке этой страницы. Раздел «Аналитика» на странице статьи подсвечивается классом `section-active`, без `aria-current`. Если открыта страница из «Ещё», у `details` стоит класс `section-here`, атрибута `open` нет. На странице контакта `aria-current` стоит на кнопке `.head-cta`.
 
 Подписи EN: Services, Markets, Industries, Insights, About, More, Contact. ZH: 服务, 市场, 行业, 专业洞察, 关于我们, 更多, 联系.
 
@@ -65,9 +74,11 @@ ChatGPT может опираться на эти классы при сборк
 
 ```html
 <nav class="wrap crumb" aria-label="Навигационная цепочка">
-  <a href="../../">Главная</a>
-  <a href="../../insights/">Аналитика</a>
-  <span aria-current="page">Заголовок</span>
+  <ol>
+    <li><a href="../../">Главная</a></li>
+    <li><span class="sep" aria-hidden="true">/</span><a href="../../insights/">Аналитика</a></li>
+    <li><span class="sep" aria-hidden="true">/</span><span aria-current="page">Заголовок</span></li>
+  </ol>
 </nav>
 ```
 
@@ -94,12 +105,12 @@ EN `aria-label="Breadcrumb"`. ZH `aria-label="面包屑导航"`.
   <p class="group-kicker">01</p>
   <h2>Регистрация и выход на рынок</h2>
   <div class="grid">
-    <article class="card" id="registration"><h2>…</h2>…<h3 class="result">Результат проекта</h3>…</article>
+    <article class="card" id="registration"><h3>…</h3>…<h4 class="result">Результат проекта</h4>…</article>
   </div>
 </section>
 ```
 
-Заголовок услуги остаётся `h2`. Строка результата понижена до `h3.result`, текст не менялся.
+Заголовок группы остаётся `h2`. Заголовок услуги — `h3`. Строка результата — `h4.result`. Размер карточки задаёт CSS, текст не менялся.
 
 Маршруты `/{lang}/services/{slug}/` в этой ветке **не ссылаются**: страниц ещё нет, статический checker отклоняет отсутствующий путь. Зависимость от content PR. После появления страниц интегратор заменяет якорь на прямой URL и оставляет якорь как вход.
 
@@ -111,7 +122,7 @@ EN `aria-label="Breadcrumb"`. ZH `aria-label="面包屑导航"`.
 Три колонки: представление, основные разделы, дополнительные и правовая ссылка. Смысл privacy-страниц не меняется; меняется только оболочка.
 
 ## Адаптив
-- до 900px: hero, рынки и футер в одну колонку; панель «Ещё» статична, не выпадает за экран;
+- до 900px: hero, рынки и футер в одну колонку; панель «Ещё» в потоке документа и закрыта, пока её не откроют;
 - до 480px: меньше вертикальных полей;
 - цель нажатия меню, языка и кнопок: min-height 44px;
 - печать скрывает шапку, крошки, кнопки и декоративный атлас.
