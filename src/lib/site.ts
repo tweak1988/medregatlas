@@ -95,13 +95,13 @@ export const notes: Note[] = [
       "ISO 13485 is the quality management standard medical device manufacturers are expected to work to. It sits on the ideas of ISO 9001 and adds the controls a device file actually needs: design and development, purchasing, production, complaint handling, and the records that show each of those happened.",
       "Auditors do not fail you for a missing logo on a procedure. They fail you for the gap between the procedure and the device. Design inputs that do not trace to the intended purpose, a supplier file that never defines what “critical” means, or a CAPA that closes with “training completed” and no check that the problem stopped — those are the findings.",
       "Management review is where the system is examined. If the inputs are a stack of charts nobody questions, the review does not examine the system. Put complaints, audit results, supplier problems, and the regulatory changes that affect this device on the agenda.",
-      "The technical documentation and the QMS are one system. A design history file that cannot be walked from input to output to verification will not be rescued by a well-formatted quality manual.",
+      "The technical documentation and the QMS are one system. A design and development file that cannot be walked from input to output to verification will not be rescued by a well-formatted quality manual.",
     ],
     bodyRu: [
       "ISO 13485 — стандарт системы менеджмента качества, по которому работают производители медицинских изделий. Он опирается на ISO 9001 и добавляет то, без чего досье не живёт: проектирование и разработку, закупки, производство, работу с жалобами и записи о том, что это действительно было.",
       "Аудитора не смущает отсутствие логотипа на процедуре. Его смущает разрыв между процедурой и изделием. Входные данные проектирования, которые не прослеживаются к назначению. Файл поставщика, где не сказано, что значит «критичный». CAPA, закрытая фразой «обучение проведено», без проверки, что проблема прекратилась. Это и есть несоответствия.",
       "Анализ со стороны руководства — место, где систему проверяют. Если на вход кладут графики, которые никто не оспаривает, система не проверяется. В повестку должны входить жалобы, результаты аудитов, проблемы поставщиков и регуляторные изменения по этому изделию.",
-      "Техническая документация и СМК — одна система. Файл истории проектирования, по которому нельзя пройти от входа к выходу и к верификации, не спасёт аккуратно свёрстанное руководство по качеству.",
+      "Техническая документация и СМК — одна система. Файл проектирования и разработки, по которому нельзя пройти от входа к выходу и к верификации, не спасёт аккуратно свёрстанное руководство по качеству.",
     ],
     checks: [
       "Trace one design input back to the intended purpose and forward to a test.",
@@ -126,13 +126,13 @@ export const notes: Note[] = [
       "ISO 14971 is how a manufacturer identifies hazards, estimates and evaluates risk, controls it, and decides whether the residual risk is acceptable. The standard does not reward a long hazard list. It rewards a chain you can follow: hazard, hazardous situation, harm, control, and the evidence that the control works.",
       "Benefit-risk is not a paragraph of optimism at the end. If the clinical benefit is described in one document and the residual risks in another, and they never meet, the conclusion is decorative. The same intended purpose has to sit at the top of both.",
       "Production and post-production information is part of the process, not an appendix. Complaints, nonconformities, and new literature are how you learn whether the risk file was wrong. A file that cannot be updated is already out of date.",
-      "Risk controls that exist only as warnings in the instructions are the weakest kind. If the hazard can be designed out or guarded against, a sentence in the instructions for use is not a control. It is an admission that there is no control.",
+      "Risk controls that exist only as warnings in the instructions are the weakest kind. ISO 14971 puts information for safety last, after design and protective measures. If the hazard can be designed out or guarded against, a sentence in the instructions for use is not a substitute for that earlier control.",
     ],
     bodyRu: [
       "ISO 14971 описывает, как производитель выявляет опасности, оценивает риск, снижает его и решает, приемлем ли остаточный риск. Длинный перечень опасностей сам по себе ничего не даёт. Нужна цепочка, по которой можно пройти: опасность, опасная ситуация, вред, мера и доказательство, что мера работает.",
       "Соотношение пользы и риска — не бодрый абзац в конце. Если польза описана в одном документе, а остаточные риски в другом, и они нигде не встречаются, вывод ничего не решает. В начале обоих документов должно стоять одно и то же назначение.",
       "Сведения с производства и из обращения — часть процесса, а не приложение. Жалобы, несоответствия и новая литература показывают, где оценка риска была неверной. Файл, который нельзя обновить, уже устарел.",
-      "Мера, которая существует только как предупреждение в инструкции, — самая слабая. Если опасность можно убрать конструкцией или закрыть защитой, фраза в инструкции по применению — не мера. Это признание, что меры нет.",
+      "Мера, которая существует только как предупреждение в инструкции, — самая слабая. По ISO 14971 информация по безопасности идёт после конструктивных и защитных мер. Если опасность можно убрать конструкцией или закрыть защитой, фраза в инструкции по применению эту более раннюю меру не заменяет.",
     ],
     checks: [
       "Pick one hazard and walk it to a control and a verification record.",
@@ -300,6 +300,37 @@ export const notes: Note[] = [
       "Проверьте, что маршрут соответствия совпадает с классом, который вы только что написали.",
     ],
   },
+  {
+    slug: "sgr",
+    plate: "10",
+    title: "State registration (SGR)",
+    titleRu: "Свидетельство о государственной регистрации",
+    dek: "An SGR is not a certificate, and it is not a general permit. The list is closed.",
+    dekRu: "СГР — не сертификат и не общий допуск. Перечень закрытый.",
+    search: "СГР свидетельство о государственной регистрации ТР ТС 009 Решение 299 дезсредства косметика БАД",
+    body: [
+      "A certificate of state registration is issued against a closed list. It is not a certificate from a certification body, and it does not stand in for a declaration where the regulation asks for one.",
+      "For cosmetics under TR CU 009/2011 the usual document is a declaration of conformity. State registration is for the products in Annex 12: children’s cosmetics, artificial tanning, skin lightening, tattoo cosmetics, intimate cosmetics, chemical hair colouring and perming, depilation, and some oral-hygiene products. The regulation does not require a certificate.",
+      "Disinfectants are not cosmetics. They are registered under Decision No. 299 of the Customs Union Commission, through Rospotrebnadzor. The same section of the list covers household chemicals, materials for drinking water, articles in contact with food, and adult hygiene items. Other regulations require state registration for food supplements, specialised food, new food additives, and some children’s goods. Ordinary adult cosmetics, ordinary packaged water, toys, and medicines are not on these lists.",
+      "A voluntary certificate, if the market asks for one, sits on top and replaces none of the mandatory documents. The applicant signs the declaration. The authority issues the state registration. This practice issues neither.",
+    ],
+    bodyRu: [
+      "Свидетельство о государственной регистрации выдают по закрытому перечню. Это не сертификат органа по сертификации и не замена декларации там, где регламент требует именно её.",
+      "Для косметики по ТР ТС 009/2011 обычный документ — декларация соответствия. СГР нужно продукции из приложения 12: детской, для загара, отбеливания кожи, татуажа, интимной, для химического окрашивания и завивки волос, для депиляции и части средств гигиены полости рта. Обязательного сертификата регламент не предусматривает.",
+      "Дезсредства — не косметика. Их регистрируют по Решению Комиссии Таможенного союза № 299, через Роспотребнадзор. Тот же раздел перечня закрывает бытовую химию, материалы для питьевой воды, изделия в контакте с пищей и гигиену для взрослых. По другим регламентам СГР требуют БАД, специализированное питание, новые пищевые добавки и часть детских изделий. Обычная взрослая косметика, обычная упакованная вода, игрушки и лекарства в эти перечни не входят.",
+      "Добровольный сертификат, если его просит рынок, идёт поверх и ни один обязательный документ не заменяет. Декларацию подписывает заявитель. СГР выдаёт уполномоченный орган. Эта практика не выдаёт ни того, ни другого.",
+    ],
+    checks: [
+      "Match the claim to the list: Annex 12 of TR CU 009, Section II of Decision No. 299, or the specific regulation.",
+      "Do not call an SGR a certificate, and do not put a voluntary certificate in place of the mandatory form.",
+      "For a disinfectant, check that disinfection is actually claimed. Without that claim the route may be different.",
+    ],
+    checksRu: [
+      "Сверьте заявление с перечнем: приложение 12 ТР ТС 009, раздел II Решения № 299 или конкретный регламент.",
+      "Не называйте СГР сертификатом и не ставьте добровольный сертификат вместо обязательной формы.",
+      "Для дезсредства проверьте, что обеззараживание действительно заявлено. Без этого заявления маршрут может быть другим.",
+    ],
+  },
 ];
 
 export const services = [
@@ -330,6 +361,27 @@ export const services = [
     titleRu: "Подготовка к проверке",
     text: "Before a notified body or internal audit, walk the file as a reviewer would. Find the questions that will be asked and the pages that do not yet answer them.",
     textRu: "Перед проверкой нотифицированного органа или внутренним аудитом читаю досье так, как его прочитал бы рецензент. Собираю вопросы, которые зададут, и страницы, которые на них пока не отвечают.",
+  },
+  {
+    id: "localisation",
+    title: "Localising production in Russia",
+    titleRu: "Локализация производства в РФ",
+    text: "When manufacturing moves to a site in the Russian Federation, the file, the labelling, and the quality system have to name that site. Resolution No. 719 asks whether the operations that earn localisation points are actually done there; the registration rules ask the same of the dossier. I set out what changes in the technical documentation, the quality agreement, and the procedures at the Russian site. A registration decision, and inclusion in the industrial-products register, are not offered.",
+    textRu: "Если выпуск переносят на площадку в Российской Федерации, в досье, на маркировке и в системе качества должна стоять именно она. Постановление № 719 смотрит, выполняются ли на этой площадке операции, за которые начисляют баллы локализации; правила регистрации спрашивают то же у досье. Показываю, что меняется в технической документации, в соглашении о качестве и в процедурах площадки. Решение регистрирующего органа и включение в реестр промышленной продукции не обещаю.",
+  },
+  {
+    id: "ar",
+    title: "Authorised representative",
+    titleRu: "Формирование УПП",
+    text: "Under the Russian registration rules (Resolution No. 1684), a foreign manufacturer must appoint an authorised representative: a legal entity or a sole trader resident in the Russian Federation. This is not the EU authorised representative of MDR Article 11. I draft the authorisation, the list of duties, and check that the same name is used in the file and on the labelling. This practice does not itself become the representative, and a registration decision is not offered.",
+    textRu: "По правилам регистрации медицинских изделий (постановление № 1684) иностранный изготовитель назначает уполномоченного представителя: юридическое лицо или индивидуального предпринимателя — резидента Российской Федерации. Это не уполномоченный представитель по статье 11 MDR. Готовлю доверенность, перечень обязанностей и сверку: в досье и на маркировке должно стоять одно и то же лицо. Сам представителем не становлюсь. Решение регистрирующего органа не обещаю.",
+  },
+  {
+    id: "conformity",
+    title: "Declaration and state registration",
+    titleRu: "Декларация и СГР",
+    text: "For cosmetics under TR CU 009/2011 the usual document is a declaration of conformity. Products on the regulation’s list, including children’s cosmetics, go to state registration instead. Disinfectants are not cosmetics: the mandatory document is a certificate of state registration under Decision No. 299 of the Customs Union Commission, issued through Rospotrebnadzor. The same form covers household chemicals, materials in contact with drinking water or food, adult hygiene items, and, under other regulations, food supplements, specialised food, and certain children’s goods. I prepare the composition, the labelling, the intended use, and the evidence each route actually asks for. A voluntary certificate, if one is wanted, sits on top and does not replace either document. The declaration is yours to sign. State registration is decided by the authority, not by this practice.",
+    textRu: "Для косметики по ТР ТС 009/2011 обычный документ — декларация соответствия. Продукция из перечня регламента, в том числе детская, идёт на государственную регистрацию. Дезсредства — не косметика: обязательный документ — свидетельство о государственной регистрации по Решению Комиссии Таможенного союза № 299, через Роспотребнадзор. Та же форма закрывает бытовую химию, материалы для питьевой воды и контакта с пищей, гигиену для взрослых, а по другим регламентам — БАД, специализированное питание и часть детских изделий. Готовлю состав, маркировку, назначение и доказательства под тот маршрут, который действительно нужен. Добровольный сертификат, если он нужен, идёт поверх и ни один из этих документов не заменяет. Декларацию подписываете вы. СГР выдаёт орган, не эта практика.",
   },
 ];
 
@@ -385,7 +437,7 @@ export const bounds = [
   },
 ];
 
-export const standards = ["MDR 2017/745", "IVDR 2017/746", "ISO 13485", "ISO 14971", "GSPR", "PMS"];
+export const standards = ["MDR 2017/745", "IVDR 2017/746", "ISO 13485", "ISO 14971", "GSPR", "PMS", "PP RF 719", "PP RF 1684", "TR CU 009", "Decision 299"];
 
 export function noteBySlug(slug: string) {
   return notes.find((n) => n.slug === slug);
