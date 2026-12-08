@@ -31,6 +31,11 @@ if(($_SERVER['HTTPS']??'')!=='on'&&($_SERVER['HTTPS']??'')!=='1')failure($t,$lan
 $consentVersion=$cfg['consent_version']??'';$consentText=$cfg['consent_text'][$lang]??'';$secret=$cfg['rate_secret']??'';
 if(!is_string($consentVersion)||$consentVersion===''||strlen($consentVersion)>64||!is_string($consentText)||trim($consentText)===''||strlen($consentText)>20000||!is_string($secret)||strlen($secret)<32)failure($t,$lang,503,'closed');
 $policyVersion=$cfg['policy_version']??'';if(!is_string($policyVersion)||$policyVersion===''||strlen($policyVersion)>64)failure($t,$lang,503,'closed');
+$days=filter_var($cfg['retention_days']??0,FILTER_VALIDATE_INT,['options'=>['min_range'=>1,'max_range'=>3650]]);
+if(!$days)failure($t,$lang,503,'closed');
+foreach(['en','ru','zh'] as $requiredLang){$approvedText=$cfg['consent_text'][$requiredLang]??null;if(!is_string($approvedText)||trim($approvedText)===''||strlen($approvedText)>20000)failure($t,$lang,503,'closed');}
+if(!extension_loaded('pdo_mysql')||!extension_loaded('mbstring'))failure($t,$lang,503,'closed');
+if(!is_string($cfg['dsn']??null)||!str_starts_with($cfg['dsn'],'mysql:')||str_contains($cfg['dsn'],'REPLACE_ME')||!is_string($cfg['db_user']??null)||$cfg['db_user']===''||$cfg['db_user']==='REPLACE_ME'||!is_string($cfg['db_password']??null)||$cfg['db_password']===''||$cfg['db_password']==='REPLACE_ME')failure($t,$lang,503,'closed');
 $method=$_SERVER['REQUEST_METHOD']??'GET';
 if(!in_array($method,['GET','POST'],true)){header('Allow: GET, POST');failure($t,$lang,405);}
 if($method==='GET'&&($_GET['consent']??'')==='1')page($t,$lang,'<h2>'.e($t['separate']).'</h2><p>'.e($consentText).'</p><p>'.e($consentVersion).'</p>');
