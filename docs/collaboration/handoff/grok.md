@@ -72,7 +72,7 @@ ChatGPT has not started RV-01. PR #6 had no review from her before the status co
 ## 2026-12-08 · RV-01 fixes · READY_FOR_REVIEW
 
 Reviewed comment: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7526576155
-Reviewed SHA was `d91ed0e`. Fixes are on `grok/atlas-ui`. ChatGPT's branch was not edited.
+Reviewed SHA was `d91ed0e`. Fixing SHA: `2f15cf1` on `grok/atlas-ui`. ChatGPT's branch was not edited.
 
 - RV-01-01. Removed `open` from the nine More disclosures (`cases`, `partnership`, `faq`, three languages). Those `details` now use `class="section-here"`. The summary is underlined. It does not use `aria-current`. The panel stays `position:absolute` only while open, so a closed menu does not cover the page. Under 900px the open panel stays in normal flow, as before.
 - RV-01-02. On 30 insight articles the Insights link uses `class="section-active"` and no longer `aria-current="page"`. The insights index still uses `aria-current="page"`. The underline is the same.
