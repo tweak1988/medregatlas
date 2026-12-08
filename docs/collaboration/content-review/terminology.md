@@ -13,4 +13,17 @@
 | Клиническая оценка | Clinical evaluation | 临床评价 |
 | Компетентный орган | Competent authority | 主管机构 |
 
+| Оценка соответствия | Conformity assessment | 符合性评估 |
+| Техническая документация | Technical documentation | 技术文件 |
+| Общие требования безопасности и эффективности (GSPR) | General safety and performance requirements (GSPR) | 一般安全与性能要求（GSPR） |
+| Нотифицированный орган | Notified body | 公告机构 |
+| Оценка характеристик | Performance evaluation | 性能评价 |
+| Научная обоснованность | Scientific validity | 科学有效性 |
+| Аналитические / клинические характеристики | Analytical / clinical performance | 分析性能 / 临床性能 |
+| Пострегистрационное клиническое наблюдение (PMCF) | Post-market clinical follow-up (PMCF) | 上市后临床随访（PMCF） |
+| Пострегистрационное наблюдение за характеристиками (PMPF) | Post-market performance follow-up (PMPF) | 上市后性能随访（PMPF） |
+| Полномочия представителя | Representative's mandate | 授权代表的授权范围 |
+| Матрица ответственности | Responsibility matrix | 责任矩阵 |
+| Прослеживаемость | Traceability | 可追溯性 |
+
 Не приравнивать регистрационную процедуру к европейской оценке соответствия; не подразумевать автоматическое признание доказательств или гарантию регистрации.
