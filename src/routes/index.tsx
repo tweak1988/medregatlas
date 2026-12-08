@@ -23,7 +23,7 @@ function Home() {
   const cards = byLang(
     lang,
     [
-      ["01", "Scope first", "Fix the intended purpose before the other sections are written."],
+      ["01", "Scope first", "The intended purpose is fixed before the other sections are written."],
       ["02", "One chain", "The claim, the evidence, the risk control, and the label describe the same use."],
       ["03", "Procedures in use", "A procedure that nobody follows is not a quality system."],
     ],
@@ -41,7 +41,7 @@ function Home() {
   return (
     <SiteShell>
       <p className="text-xs tracking-[0.18em] text-stamp uppercase">
-        {byLang(lang, "EU regulatory writing", "Практика", "欧盟法规文书")}
+        {byLang(lang, "EU regulatory writing", "Регуляторные тексты", "欧盟法规文书")}
       </p>
       <h1 className="mt-4 max-w-3xl text-4xl text-ink sm:text-6xl">
         {byLang(
@@ -54,9 +54,9 @@ function Home() {
       <p className="mt-6 max-w-2xl text-lg text-muted">
         {byLang(
           lang,
-          "MedRegAtlas is Anton Barkov’s practice. I draft and review technical documentation for EU medical devices: intended purpose, clinical and performance evaluation, risk management, and the quality system that has to support them. The writing is structured so a reviewer can follow the argument. Separate briefs cover production in Russia, the authorised representative, and declaration or state registration for cosmetics and disinfectants.",
-          "MedRegAtlas — практика Антона Баркова. Готовлю и проверяю тексты технического досье медицинских изделий для рынка ЕС: назначение, клиническую оценку и оценку эффективности, управление рисками и систему качества. Текст строится так, чтобы рецензент мог пройти по аргументу. Отдельные задачи — локализация производства в РФ, формирование уполномоченного представителя, декларация и СГР на косметику и дезсредства.",
-          "MedRegAtlas 是 Anton Barkov 的个人执业。我为欧盟医疗器械起草并审阅技术文档，包括预期用途、临床评价与性能评价、风险管理，以及支撑这些内容的质量管理体系。行文的目的，是让审评人员能顺着论证往下读。另有三项委托：在俄罗斯落地生产、设立授权代表，以及化妆品和消毒剂的符合性声明与国家注册。",
+          "MedRegAtlas prepares and reviews technical documentation for EU medical devices: intended purpose, clinical and performance evaluation, risk management, and the quality system that has to support them. The writing is structured so a reviewer can follow the argument. Separate work covers production in Russia, the authorised representative under the Russian registration rules, and declaration or state registration for cosmetics, disinfectants, and the other products on those lists.",
+          "MedRegAtlas готовит и проверяет техническую документацию медицинских изделий для рынка ЕС: назначение, клиническую оценку и оценку характеристик, управление рисками и систему качества. Текст строится так, чтобы рецензент мог пройти по аргументу. Отдельные задачи — локализация производства в РФ, уполномоченный представитель по российским правилам регистрации, декларация и свидетельство о государственной регистрации на косметику, дезсредства и другую продукцию из этих перечней.",
+          "MedRegAtlas 为欧盟医疗器械准备并审阅技术文档，包括预期用途、临床评价与性能评价、风险管理，以及支撑这些内容的质量管理体系。行文的目的，是让审评人员能顺着论证往下读。另有三类工作：在俄罗斯落地生产、按俄罗斯注册规则设立授权代表，以及化妆品、消毒剂和相关清单内其他产品的符合性声明与国家注册。",
         )}
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
@@ -85,9 +85,9 @@ function Home() {
         <h2 className="mt-3 max-w-2xl text-3xl sm:text-4xl">
           {byLang(
             lang,
-            "Start with a file review, not a full rewrite.",
-            "Сначала разбор досье, а не полная переписка.",
-            "先审阅文档，而不是整份重写。",
+            "A file review comes before a full rewrite.",
+            "Разбор досье идёт раньше полной переписки.",
+            "先做文档审阅，整份重写不是起点。",
           )}
         </h2>
         <ul className="mt-8 grid gap-4 sm:grid-cols-3">

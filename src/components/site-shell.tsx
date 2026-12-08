@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { site } from "@/lib/site";
 import { CookieBanner } from "@/components/cookie-banner";
-import { useLang } from "@/lib/lang";
+import { type Lang, useLang } from "@/lib/lang";
 
 const t = {
   en: {
@@ -10,9 +10,8 @@ const t = {
     services: "Services",
     contact: "Contact",
     privacy: "Privacy policy",
-    owner: "Owner",
     data: "Personal data of people in Russia is stored on servers in Russia.",
-    limit: "A certificate, and a notified body’s decision, are not offered.",
+    limit: "A certificate is issued by a notified body, not by this site.",
   },
   ru: {
     tag: "Заметки по досье",
@@ -20,11 +19,25 @@ const t = {
     services: "Услуги",
     contact: "Контакты",
     privacy: "Политика ПДн",
-    owner: "Владелец",
     data: "Персональные данные граждан РФ хранятся на серверах в России.",
-    limit: "Сертификат и решение нотифицированного органа не обещаются.",
+    limit: "Сертификат выдаёт нотифицированный орган, не этот сайт.",
+  },
+  zh: {
+    tag: "欧盟器械技术文档",
+    notes: "笔记",
+    services: "服务",
+    contact: "联系",
+    privacy: "隐私政策",
+    data: "俄罗斯联邦居民的个人数据存放在俄罗斯境内的服务器上。",
+    limit: "证书由公告机构颁发，不是由本网站颁发。",
   },
 };
+
+const codes: { id: Lang; label: string }[] = [
+  { id: "en", label: "EN" },
+  { id: "ru", label: "RU" },
+  { id: "zh", label: "中文" },
+];
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const { lang, setLang } = useLang();
@@ -50,13 +63,19 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             <Link to="/contact" className="text-ink hover:text-stamp">
               {s.contact}
             </Link>
-            <button
-              type="button"
-              onClick={() => setLang(lang === "en" ? "ru" : "en")}
-              className="min-h-11 border border-rule px-2 text-xs tracking-wide text-muted hover:text-ink"
-            >
-              {lang === "en" ? "RU" : "EN"}
-            </button>
+            <div className="flex border border-rule" role="group" aria-label={s.tag}>
+              {codes.map((code) => (
+                <button
+                  key={code.id}
+                  type="button"
+                  onClick={() => setLang(code.id)}
+                  aria-pressed={lang === code.id}
+                  className={`min-h-11 px-2 text-xs tracking-wide ${lang === code.id ? "bg-ink text-paper" : "text-muted hover:text-ink"}`}
+                >
+                  {code.label}
+                </button>
+              ))}
+            </div>
           </nav>
         </header>
         <main className="flex-1 py-10 sm:py-14">{children}</main>
@@ -64,9 +83,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <p className="text-ink">{site.name}</p>
-              <p>
-                {s.owner}: {site.owner}
-              </p>
               <p>
                 <a className="underline decoration-rule underline-offset-4 hover:text-ink" href={`mailto:${site.email}`}>
                   {site.email}

@@ -22,7 +22,7 @@ function Services() {
   return (
     <SiteShell>
       <p className="text-xs tracking-[0.18em] text-stamp uppercase">
-        {byLang(lang, "The practice", "Практика", "执业")}
+        {byLang(lang, "Scope", "Предмет", "范围")}
       </p>
       <h1 className="mt-3 max-w-3xl text-4xl sm:text-5xl">
         {byLang(lang, "What the work actually is.", "В чём состоит работа.", "工作具体做什么。")}
@@ -30,9 +30,9 @@ function Services() {
       <p className="mt-4 max-w-2xl text-muted">
         {byLang(
           lang,
-          "Seven kinds of work. None of them replaces the person who signs: the data, the decisions, and the signature stay with you. For the EU, the file has to describe one device under MDR 2017/745 or IVDR 2017/746. In Russia the briefs sit under Resolution No. 719, Resolution No. 1684, TR CU 009/2011 for cosmetics, and Decision No. 299 for disinfectants.",
-          "Семь видов работы. Ни один не подменяет того, кто подписывает: данные, решения и подпись остаются у вас. Для рынка ЕС досье должно описывать одно изделие по MDR 2017/745 или IVDR 2017/746. В России задачи опираются на постановление № 719, постановление № 1684, ТР ТС 009/2011 для косметики и Решение № 299 для дезсредств.",
-          "共有七类工作，都不代替签字的人：数据、决定和签字仍由您保留。面向欧盟时，文档必须按 MDR 2017/745 或 IVDR 2017/746 描述同一台器械。在俄罗斯，委托依据第719号决议、第1684号决议，化妆品依据 TR CU 009/2011，消毒剂依据第299号决议。",
+          "Seven kinds of work. None of them replaces the manufacturer: the data, the decisions, and the signature stay there. For the EU, the file has to describe one device under MDR 2017/745 or IVDR 2017/746. In Russia the work sits under Resolution No. 719, Resolution No. 1684, TR CU 009/2011 for cosmetics, and Decision No. 299 for disinfectants.",
+          "Семь видов работы. Ни один не подменяет производителя: данные, решения и подпись остаются у него. Для рынка ЕС досье описывает одно изделие по MDR 2017/745 или IVDR 2017/746. В России работа опирается на постановление № 719, постановление № 1684, ТР ТС 009/2011 для косметики и Решение № 299 для дезсредств.",
+          "共有七类工作，都不代替制造商：数据、决定和签字仍归制造商。面向欧盟时，文档必须按 MDR 2017/745 或 IVDR 2017/746 描述同一台器械。在俄罗斯，工作依据第719号决议、第1684号决议，化妆品依据 TR CU 009/2011，消毒剂依据第299号决议。",
         )}
       </p>
       <ul className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -76,9 +76,9 @@ function Services() {
         <p className="mt-6 max-w-2xl text-sm text-muted">
           {byLang(
             lang,
-            "A certificate, a declaration, and state registration are not offered as outcomes. A notified body, a registering authority, or Rospotrebnadzor decides. The work ends when the file names one product and the claim that is actually being made.",
-            "Сертификат, декларация и СГР как результат не обещаются. Решение принимает нотифицированный орган, регистрирующий орган или Роспотребнадзор. Работа заканчивается, когда досье называет одно изделие и то заявление, которое действительно делается.",
-            "不把证书、符合性声明或国家注册作为结果来承诺。决定权在公告机构、注册机构或消费者权益保护局。文档写明同一件产品以及实际所做的声称时，这项工作即告结束。",
+            "A certificate, a declaration, and state registration are issued by a notified body, a registering authority, or Rospotrebnadzor. The work ends when the file names one product and the claim that is actually being made.",
+            "Сертификат, декларацию и свидетельство о государственной регистрации выдаёт нотифицированный орган, регистрирующий орган или Роспотребнадзор. Работа заканчивается, когда досье называет одно изделие и то заявление, которое действительно делается.",
+            "证书、符合性声明和国家注册由公告机构、注册机构或消费者权益保护局颁发。文档写明同一件产品以及实际所做的声称时，这项工作即告结束。",
           )}
         </p>
       </section>
