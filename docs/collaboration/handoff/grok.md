@@ -3,9 +3,9 @@
 
 ## 2026-12-08 · Grok · UI-01, UI-02, UI-03, UI-04 · READY_FOR_REVIEW
 - Base: `f60f8620315e308ac513ea9d6d797532ab50854f` (`atlas-professional` / старт `grok/atlas-ui`).
-- Head: `3d70a53bc3ae6886c90d875769aa491ac47c29c4`.
-- Коммиты: `2e4e80b` UI-01; `3d70a53` UI-02–UI-04.
-- Ветка: `grok/atlas-ui`. PR: draft в `atlas-professional` открывается этим сеансом.
+- Head: `facbcf531b900a3efd66eff6982acc037f79c56c`.
+- Коммиты: `2e4e80b` UI-01; `3d70a53` UI-02–UI-04; `facbcf5` SHA в журнале.
+- Ветка: `grok/atlas-ui`. Draft PR: https://github.com/tweak1988/medregatlas/pull/6
 - Сделано:
   - UI-01. Токены, состояния ссылок, кнопок и фокуса, сетка, системная типографика, `site/assets/atlas.svg`, контракт `docs/collaboration/ui-contract.md`. Прежние классы сохранены.
   - UI-02. Главные EN/RU/ZH: тёмный hero с атласом, полоса нормативных основ с оговоркой «не сертификат», три группы услуг, рынки, профиль, три материала, честный CTA. Десять услуг не сокращались.
