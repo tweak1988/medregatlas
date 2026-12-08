@@ -21,6 +21,7 @@ export async function sendEnquiry(data: { name: string; email: string; message: 
   }
 
   // Fallback: open the visitor's mail client with the message pre-filled.
+  // Works immediately, no account needed. The message arrives when they press Send in their mail app.
   const subject = encodeURIComponent(`MedRegAtlas enquiry from ${data.name}`);
   const body = encodeURIComponent(`From: ${data.name} <${data.email}>\n\n${data.message}`);
   const href = `mailto:${site.email}?subject=${subject}&body=${body}`;

@@ -1,9 +1,15 @@
-# MedRegAtlas
+# MedRegAtlas — draft for review
 
-Draft of the site for medregatlas.com — EU medical device regulatory writing practice (Anton Barkov).
+Bilingual site (English / Russian) for an individual EU medical-device regulatory writing practice. Owner: Anton Barkov. Domain: medregatlas.com.
 
-## Stack
-TanStack Start + Tailwind. Bilingual (EN/RU), contact form, notes, services, privacy policy.
+Please review the copy, not the framework. Texts:
 
-## Status
-Draft. Not yet deployed.
+- `src/lib/site.ts` — notes, services, the four-step sequence, limits
+- `src/routes/index.tsx` — home
+- `src/routes/services.tsx` — services and how the work proceeds
+- `src/routes/contact.tsx` — contact form
+- `src/routes/privacy.tsx` — privacy policy, both languages
+- `src/routes/notes/` — notes index and a note page
+- `src/components/site-shell.tsx`, `src/components/cookie-banner.tsx` — navigation, footer, cookies
+
+English and Russian are paired. Keep MDR, IVDR, GSPR, PMCF, and intended purpose consistent.
