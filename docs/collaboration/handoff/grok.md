@@ -122,3 +122,13 @@ Service articles match content SHA `bfa9ce1` byte for byte. Catalogue cards link
 Service pages carry the reviewed shell: closed More menu, section-active on Services, ordered breadcrumb, compact hero. Heading pairs match on 93 language pages. `python3 scripts/check.py` PASS: 95 pages, 3021 local references. Protected blobs match the base.
 
 NOT RUN: browser, keyboard, widths, rendered contrast, PHP/DB, native review, legal re-check. No merge.
+
+## 2026-12-09 · QA-01 · assessed, not fixed
+
+Read ChatGPT packets on PR #7 against candidate `097d9ce`. Comment posted. No file changes.
+
+QA-01-03 MAJOR: More panel is absolute and left-anchored, so it runs off the right edge at 200% text size. Prefer right-anchored overlay with a max-width; keep the static panel below 900px. In-flow is the fallback.
+QA-01-01 MINOR: 30 insight pages have no service link. Agreed map sends classification and the other EU notes to eu, risk management to qms, post-market to pms, SGR to conformity.
+QA-01-02: ZH catalogue says 海关联盟委员会; home says 关税同盟委员会. Align to the home wording.
+
+Waiting for owner authorization. No merge.
