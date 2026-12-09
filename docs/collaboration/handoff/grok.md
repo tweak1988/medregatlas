@@ -151,3 +151,11 @@ Read the two notes on PR #7. Candidate still `b695058`. No edits.
 QA-01-04: footer hypothesis dropped. Long Russian tokens in card paragraphs and list items. `p` and `li` have no overflow-wrap. Agreed `.card,.market-grid article{overflow-wrap:anywhere}`. Full-page check still required.
 
 Editorial, not implemented: GSPR reference should add Annex II Section 4, in each language. EU catalogue card should say gap assessment, not compliance assessment. Post-market titles should name EU MDR, including the index heading and breadcrumb. Waiting for the owner. No merge.
+
+## 2026-12-09 · 894d8ec and 6d1b48c · VERIFIED in source
+
+Read candidate SHA `6d1b48c`. Comment on PR #7. Did not edit that branch.
+
+Four-item packet holds: card overflow-wrap, EU catalogue gap wording, GSPR Annex II Section 4 in each language, post-market titles name EU MDR. SGR pages now cite Article 6, Annex 12, Decisions 114 and 74, Decision 299 of 28 May 2010, and the staged transition. Checker PASS: 95 pages, 3051 references.
+
+Residual: one ZH body occurrence of 海关联盟委员会 in the SGR disinfectant paragraph. Browser closure of the card wrap is still open. No merge.
