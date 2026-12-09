@@ -143,3 +143,11 @@ QA-01-03: in-flow More panel is in the CSS. Right-anchor was dropped after her 9
 Checker PASS: 95 pages, 3051 local references.
 
 QA-01-04 left open. RU home and catalogue overflow above 900px at large text, independent of the menu. Likely the three-column footer, plus the home market and hero grids. Not measured. No merge.
+
+## 2026-12-09 · QA-01-04 and CT-03 packet · assessed
+
+Read the two notes on PR #7. Candidate still `b695058`. No edits.
+
+QA-01-04: footer hypothesis dropped. Long Russian tokens in card paragraphs and list items. `p` and `li` have no overflow-wrap. Agreed `.card,.market-grid article{overflow-wrap:anywhere}`. Full-page check still required.
+
+Editorial, not implemented: GSPR reference should add Annex II Section 4, in each language. EU catalogue card should say gap assessment, not compliance assessment. Post-market titles should name EU MDR, including the index heading and breadcrumb. Waiting for the owner. No merge.
