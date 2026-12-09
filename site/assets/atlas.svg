@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-hidden="true">
+  <rect width="560" height="460" fill="none"/>
+  <g fill="none" stroke="#40717c" stroke-width="1">
+    <path d="M40 40h480M40 120h480M40 200h480M40 280h480M40 360h480M40 420h480"/>
+    <path d="M80 30v400M180 30v400M280 30v400M380 30v400M480 30v400"/>
+  </g>
+  <circle cx="280" cy="220" r="150" fill="none" stroke="#63d6c7" stroke-width="1.5" opacity=".85"/>
+  <circle cx="280" cy="220" r="96" fill="none" stroke="#63d6c7" stroke-width="1" opacity=".55"/>
+  <ellipse cx="280" cy="220" rx="52" ry="150" fill="none" stroke="#8ee4d8" stroke-width="1" opacity=".7"/>
+  <path d="M130 220h300M168 118h224M168 322h224" fill="none" stroke="#63d6c7" stroke-width="1" opacity=".8"/>
+  <path d="M118 292c70-120 150-150 250-40 40 44 78 38 120-8" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+  <g fill="#10293d" stroke="#63d6c7" stroke-width="2">
+    <circle cx="150" cy="286" r="11"/>
+    <circle cx="248" cy="168" r="11"/>
+    <circle cx="352" cy="214" r="11"/>
+    <circle cx="456" cy="168" r="11"/>
+  </g>
+  <g fill="#63d6c7" font-family="system-ui,sans-serif" font-size="13" font-weight="700">
+    <text x="118" y="318">01</text>
+    <text x="230" y="150">02</text>
+    <text x="334" y="196">03</text>
+    <text x="438" y="150">04</text>
+  </g>
+</svg>
