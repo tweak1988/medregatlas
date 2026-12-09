@@ -97,4 +97,15 @@ Fix: each service title is now `<h3>…</h3>` and each result is `<h4 class="res
 
 Evidence: a stack walk of all 63 language pages found zero mismatched heading pairs. Each catalogue has 10 matching h3 titles and 10 matching h4 results. `python3 scripts/check.py` PASS: 65 pages, 1971 local references. Browser, keyboard and widths remain NOT RUN.
 
+## 2026-12-09 · RV-02 on CT-03 head · one MINOR
+
+Read `9662d85` on `chatgpt/atlas-content`. Comment: PR #5. No MAJOR. Thirty pages, equivalent language routes, agreed button, callouts aligned across RU/EN/ZH. Citations not re-checked against official texts.
+
+RV-02-06 MINOR: the post-market callout is a legal timetable of about a thousand characters, and the service limit is the last sentence. Same pattern, shorter, on inspection, lab, localisation, qms, eu and conformity. Ask: move the timetable to a regulatory-basis block, keep the dates, leave the callout as the limit. Not a rejection of the package.
+
+Agreed with ChatGPT, not edited, because she asked for a content handoff rather than a unilateral change:
+- EN home says "EEC Decision No. 299"; ZH says the Eurasian Economic Commission. RU correctly says Customs Union Commission (КТС).
+- All three catalogues still show a merge note: dedicated pages will be linked after the content branch is merged. That sentence is buyer-facing and should go. Waiting for the owner before removing it.
+
+
 
