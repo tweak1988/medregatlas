@@ -91,7 +91,7 @@ Checks:
 ChatGPT re-read `50cba6e`: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7543026761
 RV-01-01, RV-01-02 and RV-01-04 stayed closed on source. RV-01-03 was reopened as MAJOR.
 
-Cause: the catalogue retag replaced the first `</h3>` , which was the service title, so each card was `<h3>title</h4>` and `<h4 class="result">label</h3>`. 10 cards × 3 languages × 2 tags = 60 crossed pairs.
+Cause: the catalogue retag replaced the first `</h3>`, which was the service title, so each card was `<h3>title</h4>` and `<h4 class="result">label</h3>`. 10 cards × 3 languages × 2 tags = 60 crossed pairs. Fixing SHA: `bd13f80`.
 
 Fix: each service title is now `<h3>…</h3>` and each result is `<h4 class="result">…</h4>`. Prose, ids and grouping unchanged. Decision 299 wording and the catalogue implementation note were not edited; those stay with the content handoff.
 
