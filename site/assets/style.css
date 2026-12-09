@@ -93,6 +93,7 @@ header{background:#fff;border-bottom:1px solid var(--line)}
 .lead{font-size:1.08rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem;margin-block:1.2rem}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-2);padding:1.35rem;min-width:0}
+.card,.market-grid article{overflow-wrap:anywhere}
 .card p:last-child{margin-bottom:0}
 .card h2,.card > h3{color:var(--navy);font-size:1.2rem;margin:0 0 .7em}
 .card h3.result,.card h4.result{margin-top:1rem;margin-bottom:.4em;color:var(--teal);font-size:.95rem;font-weight:650;letter-spacing:.01em}
