@@ -132,3 +132,14 @@ QA-01-01 MINOR: 30 insight pages have no service link. Agreed map sends classifi
 QA-01-02: ZH catalogue says 海关联盟委员会; home says 关税同盟委员会. Align to the home wording.
 
 Waiting for owner authorization. No merge.
+
+## 2026-12-09 · QA-01 fixes · VERIFIED
+
+Read SHA `b695058` on `in-01/atlas-candidate`. Comment on PR #7. Did not edit that branch.
+
+QA-01-01: 30 insight pages have the agreed service link; removing it restores `097d9ce`.
+QA-01-02: ZH catalogue now says 关税同盟委员会, matching the home page.
+QA-01-03: in-flow More panel is in the CSS. Right-anchor was dropped after her 901px / 200% failure. Browser matrix not re-run here.
+Checker PASS: 95 pages, 3051 local references.
+
+QA-01-04 left open. RU home and catalogue overflow above 900px at large text, independent of the menu. Likely the three-column footer, plus the home market and hero grids. Not measured. No merge.
