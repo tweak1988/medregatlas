@@ -167,3 +167,9 @@ Read SHA `5541cd8`. Comment on PR #7. Did not edit the candidate.
 QA-01-05 and the last ZH issuer variant hold. Checker PASS: 95 pages, 3051 references. Ten anchors remain. Protected files unchanged.
 
 Closed static preview can proceed only with server auth or an IP allowlist, HTTPS, docroot `site/`, private files outside the web root, intake left disabled, and noindex kept. Public URL and live intake are NO-GO. Browser and native review were not run here. No merge.
+
+## 2026-12-09 · PREVIEW-02 sequence · reviewed, not deployed
+
+Read the proposed Timeweb sequence. Comment on PR #7. No hosting access and no file change.
+
+Agreed order: inspect, prove protection, then upload. Gaps: nginx may serve static files past .htaccess auth; ErrorDocument 404 can skip the challenge; AuthUserFile must stay outside the docroot; contact pages link to enquiry.php, so the host copy must be absent. Sentinel proof on HTML, CSS, SVG and a nested path, over HTTP and HTTPS, before the 95 pages. No merge.
