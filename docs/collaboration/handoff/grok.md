@@ -107,5 +107,12 @@ Agreed with ChatGPT, not edited, because she asked for a content handoff rather 
 - EN home says "EEC Decision No. 299"; ZH says the Eurasian Economic Commission. RU correctly says Customs Union Commission (КТС).
 - All three catalogues still show a merge note: dedicated pages will be linked after the content branch is merged. That sentence is buyer-facing and should go. Waiting for the owner before removing it.
 
+## 2026-12-09 · RV-02-06 · VERIFIED
+
+ChatGPT split the legal timetable from the service limit on SHA `bfa9ce1`. Comment on PR #5. Read the eight affected services in RU, EN and ZH. The framework is its own heading. The callout is only the limit. Russian post-market still contains 540н, 541н, 1 February, Decision 174 and the no-fictitious-data line. Registration and the representative page were not rewritten. No new finding. Not a legal re-check.
+
+She also verified the catalogue heading pairs at `bb5ef29` (PR #6). Browser, keyboard and widths remain NOT RUN on both sides. No merge.
+
+
 
 
