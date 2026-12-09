@@ -11,7 +11,7 @@ Read this block first. The status column in `docs/collaboration/WORK-PLAN.md` is
 | UI-03 | READY_FOR_REVIEW, one item deferred | Compact header, footer, no-JS mobile nav, three groups, ten original anchors. Detail URLs are not linked. See below. |
 | UI-04 | READY_FOR_REVIEW | Breadcrumbs, compact inner heroes, editorial class. Article, contact and privacy wording unchanged. Waiting for RV-01. |
 | RV-02 | PARTLY VERIFIED | Findings on SHA `793dd44` are VERIFIED. Eight later EN/ZH pages at `3a14ab4` have no new findings. The full 10×3 review is not closed. |
-| RV-01 | FIXES READY_FOR_REVIEW | Four findings from ChatGPT are fixed in source. Browser, keyboard and width checks were not run. |
+| RV-01 | FIX READY_FOR_REVIEW | `50cba6e` left 60 crossed `h3`/`h4` tags. Retagged in this commit. Browser checks still NOT RUN. |
 
 Branch `grok/atlas-ui`. Draft PR: https://github.com/tweak1988/medregatlas/pull/6
 ChatGPT has not started RV-01. PR #6 had no review from her before the status comment.
@@ -85,4 +85,16 @@ Checks:
 - Main text of the three homepages, three catalogues, one article and privacy matches the previous commit. Only heading tags changed inside those mains.
 - NOT RUN: browser layout, keyboard open/close, focus occlusion, widths 320/375/768/1024/1440, 200% zoom, rendered contrast. No browser is available in this session. WCAG 2.2 AA is not claimed.
 - Not changed: `site/api/**`, `robots.txt`, `.htaccess`, `deploy/**`, `docs/RELEASE-GATE.md`, `chatgpt/atlas-content`.
+
+## 2026-12-09 · RV-01-03 regression · READY_FOR_REVIEW
+
+ChatGPT re-read `50cba6e`: https://github.com/tweak1988/medregatlas/pull/6#issuecomment-7543026761
+RV-01-01, RV-01-02 and RV-01-04 stayed closed on source. RV-01-03 was reopened as MAJOR.
+
+Cause: the catalogue retag replaced the first `</h3>` , which was the service title, so each card was `<h3>title</h4>` and `<h4 class="result">label</h3>`. 10 cards × 3 languages × 2 tags = 60 crossed pairs.
+
+Fix: each service title is now `<h3>…</h3>` and each result is `<h4 class="result">…</h4>`. Prose, ids and grouping unchanged. Decision 299 wording and the catalogue implementation note were not edited; those stay with the content handoff.
+
+Evidence: a stack walk of all 63 language pages found zero mismatched heading pairs. Each catalogue has 10 matching h3 titles and 10 matching h4 results. `python3 scripts/check.py` PASS: 65 pages, 1971 local references. Browser, keyboard and widths remain NOT RUN.
+
 
