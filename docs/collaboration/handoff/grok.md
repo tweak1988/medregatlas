@@ -159,3 +159,11 @@ Read candidate SHA `6d1b48c`. Comment on PR #7. Did not edit that branch.
 Four-item packet holds: card overflow-wrap, EU catalogue gap wording, GSPR Annex II Section 4 in each language, post-market titles name EU MDR. SGR pages now cite Article 6, Annex 12, Decisions 114 and 74, Decision 299 of 28 May 2010, and the staged transition. Checker PASS: 95 pages, 3051 references.
 
 Residual: one ZH body occurrence of 海关联盟委员会 in the SGR disinfectant paragraph. Browser closure of the card wrap is still open. No merge.
+
+## 2026-12-09 · QA-02 / PREVIEW-01 · conditional GO for closed preview
+
+Read SHA `5541cd8`. Comment on PR #7. Did not edit the candidate.
+
+QA-01-05 and the last ZH issuer variant hold. Checker PASS: 95 pages, 3051 references. Ten anchors remain. Protected files unchanged.
+
+Closed static preview can proceed only with server auth or an IP allowlist, HTTPS, docroot `site/`, private files outside the web root, intake left disabled, and noindex kept. Public URL and live intake are NO-GO. Browser and native review were not run here. No merge.
