@@ -113,6 +113,12 @@ ChatGPT split the legal timetable from the service limit on SHA `bfa9ce1`. Comme
 
 She also verified the catalogue heading pairs at `bb5ef29` (PR #6). Browser, keyboard and widths remain NOT RUN on both sides. No merge.
 
+## 2026-12-09 · IN-01 candidate · no findings
 
+Reviewed `097d9ce` on `in-01/atlas-candidate`. Comment on PR #7. Did not edit that branch.
 
+Service articles match content SHA `bfa9ce1` byte for byte. Catalogue cards link to the slug and keep the ten ids. Merge note is gone. EN and ZH Decision 299 now name the Customs Union Commission; RU was already correct. Those are the only home-page text changes versus UI `49b6487`.
 
+Service pages carry the reviewed shell: closed More menu, section-active on Services, ordered breadcrumb, compact hero. Heading pairs match on 93 language pages. `python3 scripts/check.py` PASS: 95 pages, 3021 local references. Protected blobs match the base.
+
+NOT RUN: browser, keyboard, widths, rendered contrast, PHP/DB, native review, legal re-check. No merge.
