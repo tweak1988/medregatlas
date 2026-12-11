@@ -37,11 +37,11 @@ for page,p in pages.items():
   d=d.resolve()
   if not d.is_relative_to(ROOT) or not d.is_file():errors.append(str(rel)+": missing "+ref);continue
   if u.fragment and d in pages and u.fragment not in pages[d].ids:errors.append(str(rel)+": missing anchor "+ref)
-if len(pages)!=98:errors.append("expected 98 HTML pages")
+if len(pages)!=101:errors.append("expected 101 HTML pages")
 for lang in ("en","ru","zh"):
- if len(list((ROOT/lang).rglob("index.html")))!=32:errors.append(lang+": expected 32 pages")
+ if len(list((ROOT/lang).rglob("index.html")))!=33:errors.append(lang+": expected 33 pages")
 for lang in ("en","ru","zh"):
- for section,required in (("privacy","../consent/"),("consent","../privacy/"),("contact","../consent/")):
+ for section,required in (("privacy","../consent/"),("consent","../privacy/"),("contact","../consent/"),("privacy","../terms/"),("contact","../terms/"),("terms","../privacy/")):
   page=ROOT/lang/section/"index.html"
   if page not in pages or required not in pages[page].refs:errors.append(lang+": missing "+section+" link "+required)
 SLUGS={"registration","eu","ar","qms","inspection","lab","localisation","software","pms","conformity"}
@@ -58,10 +58,13 @@ php=(ROOT/"api/enquiry.php").read_text()
 if any(x in php.lower() for x in ("formspree","mailto:","curl_","mail(")):errors.append("unexpected external delivery code")
 if "release_approved" not in php or "enabled" not in php:errors.append("release gate missing")
 for lang in ("en","ru","zh"):
- for section in ("privacy","consent"):
+ for section in ("privacy","consent","terms"):
   raw=(ROOT/lang/section/"index.html").read_text(encoding="utf-8")
   if raw.count('<meta name="mra-document-status" content="draft">')!=1 or raw.count('<meta name="mra-document-version" content="01">')!=1:errors.append(lang+": draft legal metadata "+section)
   if section=="consent" and raw.count('id="mra-consent-text"')!=1:errors.append(lang+": canonical consent block")
+  if section=="terms":
+   for other in ("en","ru","zh"):
+    if other!=lang and f"../../{other}/terms/" not in pages[ROOT/lang/section/"index.html"].refs:errors.append(lang+": missing terms language switch "+other)
 if "mraLoadLegalDocuments" not in php or "legal-documents.php" not in php:errors.append("legal document gate missing")
 if errors:raise SystemExit("\n".join(errors))
 print(f"PASS: {len(pages)} static pages, {count} local references; PHP source guard checks (not runtime tests)")
