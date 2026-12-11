@@ -18,7 +18,7 @@ PASS = observed result meets expectation; FAIL = observed deviation; BLOCKED = p
 
 | ID | Verification | Acceptance criterion | Required evidence |
 |---|---|---|---|
-| S01 | Run python3 scripts/check.py against candidate checkout | 98 static pages; 32 index pages per language; local references, anchors, h1, noindex and draft markers pass | complete stdout, exit code, commit |
+| S01 | Run python3 scripts/check.py against candidate checkout | 101 static pages; 33 index pages per language; local references, anchors, h1, noindex and draft markers pass | complete stdout, exit code, commit |
 | S02 | Compare catalogue and service pages | ten catalogue anchors and ten detail pages in each language, correct card links | route inventory |
 | S03 | All language switches, legal/contact links and navigation | equivalent destinations, no broken or wrong-language routes | crawl report, manual sampling |
 | S04 | Preview restrictions | robots disallow all; noindex headers/meta; restricted host authentication independent of robots | response headers, access test |
@@ -46,7 +46,7 @@ PASS = observed result meets expectation; FAIL = observed deviation; BLOCKED = p
 | H03 | Deployment manifest and rollback | deploy only site/; no secrets/docs/deploy/scripts in docroot; backup and rollback rehearsed with synthetic data | manifest, restore test |
 | H04 | Logs, backup, evidence and incident handling | no request-body logging; approved retention, restoration prevention, evidence disposal and response arrangements | private procedure and test evidence |
 | H05 | Domain and contact mailbox | control verified; actual contact works; forwarding, storage and data geography checked | provider confirmation and test email |
-| R01 | Legal release and operations | approved policy/consents in all languages, six exact hashes, retention and signed decision; no unresolved blocking issues | private approval bundle |
+| R01 | Legal release and operations | approved policy/consents and website terms in all languages, six exact policy/consent hashes, retention and signed decision; no unresolved blocking issues | private approval bundle |
 | R02 | Final launch changes | independent explicit owner approvals for public access, indexing and intake; verify actual settings afterwards | signed release decision, post-release check |
 
 ## 4. Decision rule
