@@ -8,5 +8,5 @@ return [
  'rate_secret'=>'', // generate 32+ random bytes (hex) on the host
  'consent_version'=>'','policy_version'=>'',
  'consent_text'=>['en'=>'','ru'=>'','zh'=>''], // approved separate consent, all languages
- 'retention_days'=>0, // owner-approved retention; do not enable until set
+ 'retention_months'=>0, // 1-12 calendar months, owner-approved, maximum per draft policy
 ];
