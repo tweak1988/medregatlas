@@ -4,9 +4,11 @@ from urllib.parse import urlsplit,unquote
 ROOT=(Path(__file__).resolve().parents[1]/"site").resolve()
 class Parser(HTMLParser):
  def __init__(self):
-  super().__init__();self.refs=[];self.ids=set();self.errors=[];self.h1=0;self.lang=None;self.noindex=False;self.headings=[]
+  super().__init__();self.refs=[];self.ids=set();self.errors=[];self.h1=0;self.lang=None;self.noindex=False;self.headings=[];self.in_footer=False;self.footer_refs=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
+  if tag=="footer":self.in_footer=True
+  if self.in_footer and tag=="a" and "href" in a:self.footer_refs.append(a["href"])
   if tag=="html":self.lang=a.get("lang")
   if tag=="h1":self.h1+=1
   if tag in {"h1","h2","h3","h4","h5","h6"}:self.headings.append(tag)
@@ -17,6 +19,7 @@ class Parser(HTMLParser):
    self.ids.add(a["id"])
   self.refs.extend(a[k] for k in ("href","src") if k in a)
  def handle_endtag(self,tag):
+  if tag=="footer":self.in_footer=False
   if tag in {"h1","h2","h3","h4","h5","h6"}:
    if not self.headings or self.headings.pop()!=tag:self.errors.append("mismatched heading "+tag)
 def parse(path):
@@ -29,6 +32,10 @@ for page,p in pages.items():
  rel=page.relative_to(ROOT);expected={"en":"en","ru":"ru","zh":"zh-Hans"}.get(rel.parts[0])
  if p.h1!=1 or not p.noindex or p.lang not in {"en","ru","zh-Hans"} or expected and p.lang!=expected:errors.append(str(rel)+": metadata")
  errors.extend(str(rel)+": "+e for e in p.errors)
+ if expected:
+  prefix="../"*(len(rel.parts)-2)
+  for section in ("privacy","consent","terms"):
+   if p.footer_refs.count(prefix+section+"/")!=1:errors.append(str(rel)+": missing or duplicate legal footer link "+section)
  for ref in p.refs:
   count+=1;u=urlsplit(ref)
   if u.scheme or u.netloc:errors.append(str(rel)+": external "+ref);continue
