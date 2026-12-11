@@ -37,9 +37,13 @@ for page,p in pages.items():
   d=d.resolve()
   if not d.is_relative_to(ROOT) or not d.is_file():errors.append(str(rel)+": missing "+ref);continue
   if u.fragment and d in pages and u.fragment not in pages[d].ids:errors.append(str(rel)+": missing anchor "+ref)
-if len(pages)!=95:errors.append("expected 95 HTML pages")
+if len(pages)!=98:errors.append("expected 98 HTML pages")
 for lang in ("en","ru","zh"):
- if len(list((ROOT/lang).rglob("index.html")))!=31:errors.append(lang+": expected 31 pages")
+ if len(list((ROOT/lang).rglob("index.html")))!=32:errors.append(lang+": expected 32 pages")
+for lang in ("en","ru","zh"):
+ for section,required in (("privacy","../consent/"),("consent","../privacy/"),("contact","../consent/")):
+  page=ROOT/lang/section/"index.html"
+  if page not in pages or required not in pages[page].refs:errors.append(lang+": missing "+section+" link "+required)
 SLUGS={"registration","eu","ar","qms","inspection","lab","localisation","software","pms","conformity"}
 for lang in ("en","ru","zh"):
  catalogue=ROOT/lang/"services"/"index.html"
