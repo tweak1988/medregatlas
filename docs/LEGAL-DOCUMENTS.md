@@ -4,6 +4,8 @@ Status: draft review candidate; no approval, deployment or collection authorised
 
 The six static pages (RU, EN, ZH policy and consent) are the sole source of consent text and policy bytes for the enquiry handler. No duplicate consent_text array is used. Consent pages contain exactly one div with id="mra-consent-text", holding only plain-text p elements with HTML entities where needed. Draft notes remain outside the block. The private config has a separate legal_documents_approved flag, two document versions and six SHA-256 values. Empty defaults and draft metadata cannot accept data.
 
+The separate website terms pages at /ru/terms/, /en/terms/ and /zh/terms/ are informational terms, not an offer or a consent instrument. They require owner review before public launch but are not part of the six-file runtime consent manifest. Cookie information is in section 7 of the privacy policy; verify actual cookies and server-side session retention on the host. Review all public pages together. No additional consent is implied by reading the terms.
+
 ## Approval and deployment checklist
 
 1. Confirm operator identity/status/address, hosting provider and actual contractual role, rights contact, scope, lawful bases, retention and relevant notifications. Review all languages and match MRA-PD-01 and MRA-PD-02. Do not publish private residential data in the public repository; use a separately controlled production package and an approved legally appropriate public contact address.
