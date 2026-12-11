@@ -7,7 +7,7 @@
 - [ ] Test live controlled preview, PHP and DB paths, consent records, CSRF, invalid input, rate limit, deletion/backup controls and no third-party requests. Review least privilege and monitoring. No real PII during tests.
 - [ ] Approve the 1–12 calendar-month enquiry retention rule, review last substantive contact and remaining lawful bases, and confirm the same retention setting in web and CLI configs.
 - [ ] Complete destruction QA per docs/DATA-DESTRUCTION.md: transactional deletion plus event, restricted export, signed act, three-year evidence retention, backup and restoration controls. Verify separation of database roles, no private config or exports exposed and purge disabled until separately approved.
-- [ ] Verify that approved RU/EN/ZH consent texts, displayed policy and recorded versions match exactly. Draft pages are not approved.
+- [ ] Verify approved RU/EN/ZH consent and policy through the six-file manifest, separate approval flag, archival, unit and host tests in docs/LEGAL-DOCUMENTS.md. Draft pages are not approved.
 - [ ] Verify browser accessibility, mobile widths, 200% zoom, HTTP routing, TLS, caching, header delivery and 404.
 - [ ] Confirm production canonical URLs, hreflang and sitemap. Replace preview robots/noindex and notices only at approved public launch. Noindex is not access control.
 
