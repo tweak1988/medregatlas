@@ -11,4 +11,11 @@
 - [ ] Verify browser accessibility, mobile widths, 200% zoom, HTTP routing, TLS, caching, header delivery and 404.
 - [ ] Confirm production canonical URLs, hreflang and sitemap. Replace preview robots/noindex and notices only at approved public launch. Noindex is not access control.
 
-No release approval inferred. No certification of legal compliance.
+## Controlled acceptance evidence
+
+- Use docs/QA-ACCEPTANCE.md (MRA-WEB-01) for execution and acceptance criteria.
+- Record observed results in docs/QA-EVIDENCE.md (MRA-WEB-02) or private evidence records; module tests alone are insufficient.
+- Resolve applicable blockers in docs/OPEN-ITEMS.md (MRA-WEB-03).
+- Record each independent owner decision using docs/RELEASE-RECORD.md (MRA-WEB-04) in private controlled storage.
+
+Current disposition: HOLD / NOT RELEASED. No release approval inferred. No certification of legal compliance.
