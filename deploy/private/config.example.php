@@ -7,6 +7,11 @@ return [
  'db_user'=>'REPLACE_ME','db_password'=>'REPLACE_ME',
  'rate_secret'=>'', // generate 32+ random bytes (hex) on the host
  'consent_version'=>'','policy_version'=>'',
- 'consent_text'=>['en'=>'','ru'=>'','zh'=>''], // approved separate consent, all languages
+ 'legal_documents_approved'=>false, // separately approved six-document release only
+ 'legal_document_sha256'=>[
+  'en'=>['consent'=>'','privacy'=>''],
+  'ru'=>['consent'=>'','privacy'=>''],
+  'zh'=>['consent'=>'','privacy'=>''],
+ ], // exact SHA-256 of approved deployed HTML files; never use draft hashes
  'retention_months'=>0, // 1-12 calendar months, owner-approved, maximum per draft policy
 ];
