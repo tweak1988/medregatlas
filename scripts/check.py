@@ -57,5 +57,11 @@ if "Disallow: /" not in (ROOT/"robots.txt").read_text():errors.append("preview r
 php=(ROOT/"api/enquiry.php").read_text()
 if any(x in php.lower() for x in ("formspree","mailto:","curl_","mail(")):errors.append("unexpected external delivery code")
 if "release_approved" not in php or "enabled" not in php:errors.append("release gate missing")
+for lang in ("en","ru","zh"):
+ for section in ("privacy","consent"):
+  raw=(ROOT/lang/section/"index.html").read_text(encoding="utf-8")
+  if raw.count('<meta name="mra-document-status" content="draft">')!=1 or raw.count('<meta name="mra-document-version" content="01">')!=1:errors.append(lang+": draft legal metadata "+section)
+  if section=="consent" and raw.count('id="mra-consent-text"')!=1:errors.append(lang+": canonical consent block")
+if "mraLoadLegalDocuments" not in php or "legal-documents.php" not in php:errors.append("legal document gate missing")
 if errors:raise SystemExit("\n".join(errors))
 print(f"PASS: {len(pages)} static pages, {count} local references; PHP source guard checks (not runtime tests)")
