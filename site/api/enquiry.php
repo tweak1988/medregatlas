@@ -31,8 +31,8 @@ if(($_SERVER['HTTPS']??'')!=='on'&&($_SERVER['HTTPS']??'')!=='1')failure($t,$lan
 $consentVersion=$cfg['consent_version']??'';$consentText=$cfg['consent_text'][$lang]??'';$secret=$cfg['rate_secret']??'';
 if(!is_string($consentVersion)||$consentVersion===''||strlen($consentVersion)>64||!is_string($consentText)||trim($consentText)===''||strlen($consentText)>20000||!is_string($secret)||strlen($secret)<32)failure($t,$lang,503,'closed');
 $policyVersion=$cfg['policy_version']??'';if(!is_string($policyVersion)||$policyVersion===''||strlen($policyVersion)>64)failure($t,$lang,503,'closed');
-$days=filter_var($cfg['retention_days']??0,FILTER_VALIDATE_INT,['options'=>['min_range'=>1,'max_range'=>3650]]);
-if(!$days)failure($t,$lang,503,'closed');
+$months=filter_var($cfg['retention_months']??0,FILTER_VALIDATE_INT,['options'=>['min_range'=>1,'max_range'=>12]]);
+if(!$months)failure($t,$lang,503,'closed');
 foreach(['en','ru','zh'] as $requiredLang){$approvedText=$cfg['consent_text'][$requiredLang]??null;if(!is_string($approvedText)||trim($approvedText)===''||strlen($approvedText)>20000)failure($t,$lang,503,'closed');}
 if(!extension_loaded('pdo_mysql')||!extension_loaded('mbstring'))failure($t,$lang,503,'closed');
 if(!is_string($cfg['dsn']??null)||!str_starts_with($cfg['dsn'],'mysql:')||str_contains($cfg['dsn'],'REPLACE_ME')||!is_string($cfg['db_user']??null)||$cfg['db_user']===''||$cfg['db_user']==='REPLACE_ME'||!is_string($cfg['db_password']??null)||$cfg['db_password']===''||$cfg['db_password']==='REPLACE_ME')failure($t,$lang,503,'closed');
@@ -65,7 +65,7 @@ try{
  $q=$pdo->prepare('SELECT hits FROM enquiry_limits WHERE bucket_utc=? AND ip_key=? FOR UPDATE');$q->execute([$bucket,$ipKey]);$hits=(int)$q->fetchColumn();
  if($hits>5){$pdo->commit();header('Retry-After: 3600');failure($t,$lang,429);}
  $id=bin2hex(random_bytes(16));
- $q=$pdo->prepare('INSERT INTO enquiries (id, created_utc, language, name, email, message, consent_version, policy_version, consent_text, consent_hash, consent_utc) VALUES (?, UTC_TIMESTAMP(), ?, ?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP())');
+ $q=$pdo->prepare('INSERT INTO enquiries (id, created_utc, last_contact_utc, language, name, email, message, consent_version, policy_version, consent_text, consent_hash, consent_utc) VALUES (?, UTC_TIMESTAMP(), UTC_TIMESTAMP(), ?, ?, ?, ?, ?, ?, ?, ?, UTC_TIMESTAMP())');
  $q->execute([$id,$lang,$name,$email,$message,$consentVersion,$policyVersion,$consentText,$hash]);
  $pdo->commit();
  page($t,$lang,'<p role="status">'.e($t['ok'].$id).'</p>',201);
