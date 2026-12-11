@@ -1,6 +1,6 @@
 # Release gate — integrated review edition
 
-- [ ] Confirm legal status, owner details, operator and approved public contact; verify domain/email control.
+- [ ] Confirm legal status, owner details, operator and approved public contact; verify domain/email control. Confirm public owner location/address, copyright contact and terms of use in all three languages. Verify actual cookies and session retention against the policy; assess applicable cookie rules before public release.
 - [ ] Confirm Timeweb hosting, database, session storage, logs, backups and admin access geography. Verify security and contracts, HTTPS and restricted preview. A domain or provider statement alone is insufficient.
 - [ ] Verify processing under current 152-FZ arts. 9, 12, 18(5), 18.1, 19, 22 and 149-FZ art. 10(2) as applicable. Assess GDPR applicability. Confirm required notices, processing purposes, bases, data categories, rights, retention and deletion. Approve separate consent and actual privacy notice before intake. Reference: https://mintrud.gov.ru/docs/laws/130 ; https://www.consultant.ru/document/cons_doc_LAW_511584/ ; https://eur-lex.europa.eu/eli/reg/2016/679.
 - [ ] Review all ten articles and three language editions, current normative sources, Chinese terminology, service claims and illustrative cases. Obtain owner approval.
