@@ -53,7 +53,7 @@ The example config is not evidence of actual Timeweb configuration. Noindex is n
 
 | Area | Status | Reason |
 |---|---|---|
-| Full static crawl S01–S05 | NOT RUN | complete candidate checkout not available in local container; GitHub network resolution failed |
+| Full static crawl S01–S05 | PARTIAL | E-004 source checks completed for all 101 HTML pages; local scripts/check.py execution, full language-equivalence and editorial acceptance still outstanding |
 | Browser B01–B05 | NOT RUN | full checkout and controlled host required |
 | P01 remaining PHP files | NOT RUN | exact local copies not assembled |
 | P03–P12 HTTP/DB | BLOCKED | local PHP has PDO and session, but not pdo_mysql/mbstring; no disposable MySQL or approved HTTPS test host |
@@ -62,3 +62,19 @@ The example config is not evidence of actual Timeweb configuration. Noindex is n
 | R01–R02 | BLOCKED | legal, technical and explicit owner approval outstanding |
 
 No final acceptance, operational compliance, or readiness for public deployment established. All unsigned records remain drafts. Execution and documentation prepared by assistant; owner/reviewer approval not recorded.
+
+## E-004. All-page static source review (12 December 2026)
+
+Pinned source commit: `1e5cb1833220834cf11e9427fbde8fa56a8f73fc`. GitHub tree listing (not truncated) and individual UTF-8 HTML files retrieved through the repository connector. A separate JavaScript source inspection ran in six language batches and one root-page batch because local GitHub DNS resolution failed. This was not execution of `scripts/check.py` and is not browser or server acceptance.
+
+| Scope | Pages read | href/src occurrences checked | Observed findings |
+|---|---:|---:|---|
+| RU | 33 | 1140 | 0 discrepancies in specified checks |
+| EN | 33 | 1140 | 0 discrepancies in specified checks |
+| ZH | 33 | 1140 | 0 discrepancies in specified checks |
+| Language selector and 404 | 2 | 9 | 0 discrepancies in specified checks |
+| Total | 101 | 3429 | 0 discrepancies in specified checks |
+
+Observed checks: one h1 per page, expected HTML language, preview noindex/nofollow metadata, no static form/iframe/script tags, all extracted double-quoted href/src destinations present in the pinned repository tree. For each of 99 localised pages the footer had exactly one correctly depth-relative link to privacy, consent and terms (297 required links). Localised pages were checked for duplicate id values and same-page fragment targets. Cross-page fragments were collected and compared to actual ids read from the six catalogue/market target pages: 10 service anchors and 3 market anchors per language, 39 unique targets; all present. Root pages are not required to have the localised footer. No missing targets or external href/src references were observed in the examined source.
+
+Limitations: regex-based inspection of the current double-quoted source markup, not a standards-complete HTML parser, not a live crawl. This does not establish HTTP responses, layout, accessibility, actual host authentication, CSS/resource delivery or absence of all network traffic. Full local `python3 scripts/check.py`, browser checks and host tests remain outstanding. No public release, no configuration change, no form opening. Evidence applies to the specified source snapshot; retest changed site content.
